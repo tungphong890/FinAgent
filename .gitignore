@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets
+.env
+
+# Databases & runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+finagent_checkpoints.db*
+data/uploads/
+data/outputs/
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model caches
+.cache/

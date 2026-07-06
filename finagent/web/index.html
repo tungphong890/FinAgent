@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinAgent — Phân tích BCTC đa tác nhân</title>
+<style>
+:root {
+  --bg: #0b1220; --panel: #121c2e; --panel2: #182640; --border: #24344f;
+  --text: #e8eef7; --muted: #8ea3bf; --accent: #4da3ff; --accent2: #7ee0a3;
+  --danger: #ff6b6b; --warn: #ffc46b;
+  font-size: 15px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(1200px 600px at 80% -10%, #16294a 0%, var(--bg) 55%);
+  color: var(--text); min-height: 100vh;
+}
+.container { max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
+header { display: flex; align-items: baseline; gap: 14px; margin-bottom: 26px; }
+header h1 { font-size: 1.7rem; letter-spacing: .5px; }
+header h1 span { color: var(--accent); }
+header p { color: var(--muted); font-size: .9rem; }
+.card {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 14px; padding: 22px; margin-bottom: 18px;
+}
+h2 { font-size: 1.05rem; margin-bottom: 14px; color: var(--accent); }
+label { display: block; font-size: .82rem; color: var(--muted); margin: 10px 0 4px; }
+input[type=text], textarea, select {
+  width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--panel2); color: var(--text); font-size: .92rem; outline: none;
+}
+input:focus, textarea:focus { border-color: var(--accent); }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.usecase {
+  border: 1.5px solid var(--border); border-radius: 12px; padding: 14px;
+  cursor: pointer; transition: all .15s; background: var(--panel2);
+}
+.usecase:hover { border-color: var(--accent); }
+.usecase.selected { border-color: var(--accent); background: #1a3050; box-shadow: 0 0 0 1px var(--accent); }
+.usecase h3 { font-size: .95rem; margin-bottom: 6px; }
+.usecase p { font-size: .78rem; color: var(--muted); line-height: 1.45; }
+.dropzone {
+  border: 2px dashed var(--border); border-radius: 12px; padding: 26px;
+  text-align: center; color: var(--muted); cursor: pointer; margin-top: 14px;
+  transition: all .15s; font-size: .9rem;
+}
+.dropzone.dragover, .dropzone:hover { border-color: var(--accent); color: var(--text); }
+.filelist { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.filechip {
+  background: var(--panel2); border: 1px solid var(--border); border-radius: 20px;
+  padding: 4px 12px; font-size: .8rem; display: flex; gap: 8px; align-items: center;
+}
+.filechip button { background: none; border: none; color: var(--danger); cursor: pointer; font-size: .95rem; }
+.btn {
+  background: linear-gradient(135deg, var(--accent), #2f6fce); color: #fff;
+  border: none; border-radius: 10px; padding: 12px 26px; font-size: 1rem;
+  cursor: pointer; margin-top: 18px; font-weight: 600; letter-spacing: .3px;
+}
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.secondary { background: var(--panel2); border: 1px solid var(--border); }
+/* pipeline */
+.pipeline { display: flex; flex-direction: column; gap: 6px; }
+.stage-group { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.stage {
+  display: flex; align-items: center; gap: 8px; background: var(--panel2);
+  border: 1px solid var(--border); border-radius: 10px; padding: 8px 14px;
+  font-size: .85rem; min-width: 170px; transition: all .2s;
+}
+.stage .dot { width: 10px; height: 10px; border-radius: 50%; background: #3b4d6b; flex-shrink: 0; }
+.stage.running { border-color: var(--accent); }
+.stage.running .dot { background: var(--accent); animation: pulse 1s infinite; }
+.stage.done { border-color: #2f6b4a; }
+.stage.done .dot { background: var(--accent2); }
+.stage.failed { border-color: var(--danger); }
+.stage.failed .dot { background: var(--danger); }
+.arrow { color: var(--muted); font-size: .8rem; padding: 0 2px; }
+@keyframes pulse { 50% { opacity: .35; } }
+.log {
+  background: #0d1526; border: 1px solid var(--border); border-radius: 10px;
+  padding: 12px 14px; margin-top: 16px; max-height: 260px; overflow-y: auto;
+  font-family: Consolas, monospace; font-size: .78rem; line-height: 1.6;
+}
+.log .t { color: var(--muted); margin-right: 8px; }
+.log .info { color: var(--accent); }
+.log .finished { color: var(--accent2); }
+.log .failed { color: var(--danger); }
+/* result */
+.verdict { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.badge {
+  border-radius: 12px; padding: 14px 22px; background: var(--panel2);
+  border: 1px solid var(--border); min-width: 160px;
+}
+.badge .k { font-size: .75rem; color: var(--muted); }
+.badge .v { font-size: 1.3rem; font-weight: 700; margin-top: 4px; }
+.badge.rec .v { color: var(--accent2); }
+.badge.risk-HIGH .v, .badge.risk-CRITICAL .v { color: var(--danger); }
+.badge.risk-MEDIUM .v { color: var(--warn); }
+.badge.risk-LOW .v { color: var(--accent2); }
+.report-frame {
+  background: #fff; color: #111; border-radius: 12px; padding: 34px 40px;
+  margin-top: 14px; max-height: 640px; overflow-y: auto; line-height: 1.65;
+  font-size: .93rem;
+}
+.report-frame h1, .report-frame h2, .report-frame h3 { color: #14325c; margin: 1em 0 .45em; }
+.report-frame table { border-collapse: collapse; margin: 12px 0; width: 100%; font-size: .84rem; }
+.report-frame th, .report-frame td { border: 1px solid #ccd5e0; padding: 5px 9px; text-align: left; }
+.report-frame th { background: #eef3f9; }
+.report-frame blockquote { border-left: 4px solid #4da3ff; padding: 6px 14px; color: #445; background: #f4f8fd; margin: 10px 0; }
+.downloads { display: flex; gap: 10px; margin-top: 14px; }
+.hidden { display: none; }
+table.history { width: 100%; border-collapse: collapse; font-size: .85rem; }
+table.history th, table.history td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+table.history th { color: var(--muted); font-weight: 500; }
+table.history tr { cursor: pointer; }
+table.history tr:hover td { background: var(--panel2); }
+.notice { color: var(--warn); font-size: .82rem; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Fin<span>Agent</span></h1>
+    <p>Hệ thống phân tích báo cáo tài chính đa tác nhân · LangGraph + LLM</p>
+  </header>
+
+  <!-- ============ FORM ============ -->
+  <div class="card" id="form-card">
+    <h2>1 · Thông tin phân tích</h2>
+    <div class="grid3" id="usecases">
+      <div class="usecase selected" data-value="credit_analysis">
+        <h3>🏦 Phân tích tín dụng</h3>
+        <p>Khả năng trả nợ, DSCR, stress test, điều kiện vay khuyến nghị. Dành cho ngân hàng / thẩm định.</p>
+      </div>
+      <div class="usecase" data-value="investment_analysis">
+        <h3>📈 Phân tích đầu tư</h3>
+        <p>Định giá DCF + comparables, khuyến nghị Mua/Giữ/Bán. Dành cho nhà đầu tư (công ty niêm yết).</p>
+      </div>
+      <div class="usecase" data-value="health_check">
+        <h3>🩺 Sức khỏe tài chính</h3>
+        <p>Bảng điểm, điểm mạnh/yếu, kế hoạch cải thiện 3-6 tháng. Dành cho ban lãnh đạo / SME.</p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div>
+        <label>Tên công ty *</label>
+        <input type="text" id="company_name" placeholder="VD: CTCP Sữa Việt Nam">
+      </div>
+      <div>
+        <label>Mã cổ phiếu (nếu niêm yết — để lấy giá & dữ liệu ngành)</label>
+        <input type="text" id="company_code" placeholder="VD: VNM" maxlength="10">
+      </div>
+      <div>
+        <label>Ngành nghề</label>
+        <input type="text" id="company_industry" placeholder="VD: sản xuất / bán lẻ / bất động sản / công nghệ...">
+      </div>
+      <div>
+        <label>Ghi chú thêm cho hệ thống (tùy chọn)</label>
+        <input type="text" id="user_notes" placeholder="VD: đang xin vay 50 tỷ kỳ hạn 3 năm">
+      </div>
+    </div>
+
+    <div class="dropzone" id="dropzone">
+      📄 Kéo thả hoặc bấm để chọn file BCTC (PDF / Excel, tối đa 30MB/file)<br>
+      <small>Nên upload BCTC 2-3 năm gần nhất để phân tích xu hướng</small>
+    </div>
+    <input type="file" id="fileinput" multiple accept=".pdf,.xlsx,.xls,.xlsm" class="hidden">
+    <div class="filelist" id="filelist"></div>
+    <div class="notice" id="form-notice"></div>
+    <button class="btn" id="submit-btn">🚀 Bắt đầu phân tích</button>
+  </div>
+
+  <!-- ============ PIPELINE ============ -->
+  <div class="card hidden" id="pipeline-card">
+    <h2>2 · Các agent đang làm việc</h2>
+    <div class="pipeline">
+      <div class="stage-group">
+        <div class="stage" data-node="ingestion"><span class="dot"></span>Ingestion — dữ liệu thị trường</div>
+        <span class="arrow">→</span>
+        <div class="stage" data-node="extraction"><span class="dot"></span>Extraction — trích xuất BCTC</div>
+        <span class="arrow">→</span>
+        <div class="stage" data-node="computation"><span class="dot"></span>Computation — 40+ chỉ số (Python)</div>
+      </div>
+      <div class="stage-group" style="margin-left:24px">
+        <span class="arrow">⇒ song song:</span>
+        <div class="stage" data-node="ratio_analysis"><span class="dot"></span>Ratio Agent</div>
+        <div class="stage" data-node="liquidity_analysis"><span class="dot"></span>Liquidity Agent</div>
+        <div class="stage" data-node="risk_detection"><span class="dot"></span>Risk Agent</div>
+        <div class="stage" data-node="peer_comparison"><span class="dot"></span>Peer Agent</div>
+        <div class="stage" data-node="sentiment_analysis"><span class="dot"></span>Sentiment Agent</div>
+      </div>
+      <div class="stage-group">
+        <div class="stage" data-node="validation"><span class="dot"></span>Validator — anti-hallucination</div>
+        <span class="arrow">→</span>
+        <div class="stage" data-node="bull_analysis"><span class="dot"></span>🐂 Bull Agent</div>
+        <div class="stage" data-node="bear_analysis"><span class="dot"></span>🐻 Bear Agent</div>
+        <span class="arrow">→</span>
+        <div class="stage" data-node="synthesis"><span class="dot"></span>Synthesis — quyết định</div>
+        <span class="arrow">→</span>
+        <div class="stage" data-node="report_generation"><span class="dot"></span>Report — viết báo cáo</div>
+      </div>
+    </div>
+    <div class="log" id="log"></div>
+  </div>
+
+  <!-- ============ RESULT ============ -->
+  <div class="card hidden" id="result-card">
+    <h2>3 · Kết quả</h2>
+    <div class="verdict" id="verdict"></div>
+    <div class="downloads" id="downloads"></div>
+    <div class="report-frame" id="report-html">Đang tải báo cáo…</div>
+    <button class="btn secondary" onclick="location.reload()">↻ Phân tích mới</button>
+  </div>
+
+  <!-- ============ HISTORY ============ -->
+  <div class="card" id="history-card">
+    <h2>Lịch sử phân tích</h2>
+    <table class="history"><thead>
+      <tr><th>Thời gian</th><th>Công ty</th><th>Use case</th><th>Kết luận</th><th>Trạng thái</th></tr>
+    </thead><tbody id="history-body"><tr><td colspan="5" style="color:var(--muted)">…</td></tr></tbody></table>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let useCase = "credit_analysis";
+let files = [];
+
+document.querySelectorAll(".usecase").forEach(el => {
+  el.onclick = () => {
+    document.querySelectorAll(".usecase").forEach(u => u.classList.remove("selected"));
+    el.classList.add("selected");
+    useCase = el.dataset.value;
+  };
+});
+
+const dz = $("#dropzone"), fi = $("#fileinput");
+dz.onclick = () => fi.click();
+dz.ondragover = e => { e.preventDefault(); dz.classList.add("dragover"); };
+dz.ondragleave = () => dz.classList.remove("dragover");
+dz.ondrop = e => { e.preventDefault(); dz.classList.remove("dragover"); addFiles(e.dataTransfer.files); };
+fi.onchange = () => addFiles(fi.files);
+
+function addFiles(list) {
+  for (const f of list) {
+    if (!/\.(pdf|xlsx?|xlsm)$/i.test(f.name)) continue;
+    if (!files.some(x => x.name === f.name)) files.push(f);
+  }
+  renderFiles();
+}
+function renderFiles() {
+  $("#filelist").innerHTML = files.map((f, i) =>
+    `<span class="filechip">📄 ${f.name} <button onclick="files.splice(${i},1);renderFiles()">✕</button></span>`).join("");
+}
+
+$("#submit-btn").onclick = async () => {
+  const name = $("#company_name").value.trim();
+  const code = $("#company_code").value.trim();
+  if (!name) return notice("Vui lòng nhập tên công ty.");
+  if (!files.length && !code) return notice("Cần upload file BCTC hoặc nhập mã cổ phiếu.");
+  notice("");
+  const fd = new FormData();
+  fd.append("company_name", name);
+  fd.append("company_code", code);
+  fd.append("company_industry", $("#company_industry").value.trim());
+  fd.append("user_notes", $("#user_notes").value.trim());
+  fd.append("use_case", useCase);
+  files.forEach(f => fd.append("files", f));
+  $("#submit-btn").disabled = true;
+  try {
+    const res = await fetch("/api/analyses", { method: "POST", body: fd });
+    if (!res.ok) throw new Error((await res.json()).detail || res.statusText);
+    const { analysis_id } = await res.json();
+    $("#form-card").classList.add("hidden");
+    $("#pipeline-card").classList.remove("hidden");
+    listen(analysis_id);
+  } catch (err) {
+    notice("Lỗi: " + err.message);
+    $("#submit-btn").disabled = false;
+  }
+};
+function notice(msg) { $("#form-notice").textContent = msg; }
+
+function listen(id) {
+  const es = new EventSource(`/api/analyses/${id}/events`);
+  es.onmessage = e => {
+    const ev = JSON.parse(e.data);
+    if (ev.node === "done") {
+      es.close();
+      if (ev.status === "finished") showResult(id);
+      else logLine(ev, "Phân tích thất bại: " + ev.message);
+      return;
+    }
+    const stage = document.querySelector(`.stage[data-node="${ev.node}"]`);
+    if (stage) {
+      if (ev.status === "started") stage.classList.add("running");
+      if (ev.status === "finished") { stage.classList.remove("running"); stage.classList.add("done"); }
+      if (ev.status === "failed") { stage.classList.remove("running"); stage.classList.add("failed"); }
+    }
+    logLine(ev);
+  };
+}
+function logLine(ev, override) {
+  const log = $("#log");
+  const msg = override || `${ev.node} · ${ev.status}${ev.message ? " — " + ev.message : ""}`;
+  log.innerHTML += `<div><span class="t">[${(ev.elapsed_seconds||0).toFixed(0)}s]</span><span class="${ev.status}">${msg}</span></div>`;
+  log.scrollTop = log.scrollHeight;
+}
+
+async function showResult(id) {
+  $("#result-card").classList.remove("hidden");
+  const meta = await (await fetch(`/api/analyses/${id}`)).json();
+  const conf = meta.confidence != null ? (meta.confidence * 100).toFixed(0) + "%" : "—";
+  $("#verdict").innerHTML = `
+    <div class="badge rec"><div class="k">Khuyến nghị</div><div class="v">${meta.recommendation || "—"}</div></div>
+    <div class="badge"><div class="k">Độ tin cậy</div><div class="v">${conf}</div></div>
+    <div class="badge risk-${meta.risk_level || ""}"><div class="k">Mức rủi ro</div><div class="v">${meta.risk_level || "—"}</div></div>`;
+  const dl = [];
+  const rp = meta.report_paths || {};
+  if (rp.pdf) dl.push(`<a class="btn secondary" href="/api/analyses/${id}/report.pdf">⬇ PDF</a>`);
+  if (rp.docx) dl.push(`<a class="btn secondary" href="/api/analyses/${id}/report.docx">⬇ Word</a>`);
+  if (rp.md) dl.push(`<a class="btn secondary" href="/api/analyses/${id}/report.md">⬇ Markdown</a>`);
+  $("#downloads").innerHTML = dl.join("");
+  try {
+    $("#report-html").innerHTML = await (await fetch(`/api/analyses/${id}/report.html`)).text();
+  } catch { $("#report-html").textContent = "Không tải được báo cáo."; }
+  loadHistory();
+}
+
+async function loadHistory() {
+  try {
+    const rows = await (await fetch("/api/analyses")).json();
+    $("#history-body").innerHTML = rows.length ? rows.map(r => `
+      <tr onclick="showResult('${r.id}')">
+        <td>${(r.created_at || "").slice(0, 16).replace("T", " ")}</td>
+        <td>${r.company_name}${r.company_code ? " (" + r.company_code + ")" : ""}</td>
+        <td>${r.use_case}</td><td>${r.recommendation || "—"}</td><td>${r.status}</td>
+      </tr>`).join("")
+      : `<tr><td colspan="5" style="color:var(--muted)">Chưa có phân tích nào</td></tr>`;
+  } catch {}
+}
+loadHistory();
+</script>
+</body>
+</html>
