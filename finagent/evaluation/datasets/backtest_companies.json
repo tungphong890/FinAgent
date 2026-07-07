@@ -3,6 +3,8 @@
   "company": "FLC Group",
   "ticker": "FLC",
   "use_case": "health_check",
+  "industry": "bất động sản",
+  "event_year": 2022,
   "note": "Bị hủy niêm yết HOSE 2022 do vi phạm công bố thông tin",
   "ground_truth": {
    "hose_warning": true,
@@ -13,6 +15,8 @@
   "company": "Vietnam Airlines",
   "ticker": "HVN",
   "use_case": "health_check",
+  "industry": "hàng không",
+  "event_year": 2022,
   "note": "Vốn chủ sở hữu âm, diện kiểm soát/cảnh báo 2022-2023",
   "ground_truth": {
    "hose_warning": true,
@@ -23,6 +27,8 @@
   "company": "Pomina",
   "ticker": "POM",
   "use_case": "credit_analysis",
+  "industry": "sản xuất",
+  "event_year": 2023,
   "note": "Thua lỗ nặng, đình chỉ sản xuất 2023, diện cảnh báo",
   "ground_truth": {
    "hose_warning": true,
@@ -33,6 +39,8 @@
   "company": "Novaland",
   "ticker": "NVL",
   "use_case": "credit_analysis",
+  "industry": "bất động sản",
+  "event_year": 2022,
   "note": "Áp lực trái phiếu, tái cơ cấu nợ 2022-2023",
   "ground_truth": {
    "hose_warning": false,
@@ -43,6 +51,8 @@
   "company": "HAGL Agrico",
   "ticker": "HNG",
   "use_case": "health_check",
+  "industry": "nông nghiệp",
+  "event_year": 2022,
   "note": "Lỗ lũy kế lớn, diện cảnh báo/kiểm soát",
   "ground_truth": {
    "hose_warning": true,

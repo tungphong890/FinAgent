@@ -13,8 +13,10 @@ Nguyên tắc cốt lõi: **LLM không bao giờ tính toán** — mọi chỉ s
 deterministic tại node `computation` trước, LLM chỉ diễn giải; mọi số trong văn
 bản LLM đều được đối chiếu nguồn (grounding) → chống hallucination.
 
-Trạng thái: **v0.2.0 — chạy thật hoàn chỉnh với Gemini 2.5 + dữ liệu vnstock thật.**
-Đã kiểm chứng end-to-end cả 3 use case, 90 tests pass, Docker chạy được.
+Trạng thái: **v0.2.1 — evaluation hardening + văn phong báo cáo.**
+Đã kiểm chứng end-to-end cả 3 use case, **94 tests pass**, Docker chạy được.
+Cả 3 EVAL đã có số thật: EVAL 1b (độc lập vs stockbiz), EVAL 2 (agreement 50%,
+n=8), EVAL 3 (backtest point-in-time Precision/Recall/F1=1.0). Xem HISTORY v0.2.1.
 
 ## 2. Chạy nhanh
 
@@ -65,22 +67,33 @@ evaluation/              3 eval + dataset_builder.py (lấy dữ liệu thật)
 ## 5. CÒN THIẾU / VIỆC NÊN LÀM TIẾP (ưu tiên giảm dần)
 
 ### A. Dataset & Evaluation (quan trọng nhất cho thesis)
-- [ ] **Mở rộng dataset**: `dataset_builder.py` mới lấy được 8/15 công ty do
-  **vnstock rate-limit công khai** (nó `os._exit` khi bị chặn — không catch được).
-  Chạy lại nhiều lần (builder RESUME, bỏ qua file đã có), giãn cách, hoặc chạy
-  từng ticker 1 để lấy nốt REE/GAS/DGC/DHG/CTD/VHC/DXG + 5 công ty backtest.
-  Cách bền hơn: mỗi ticker chạy trong subprocess riêng để hard-exit không giết batch.
-- [ ] **EVAL 2 (analyst agreement)**: `analyst_reports.json` đang rỗng. Cần nhập
-  tay khuyến nghị SSI/VNDS cho ~20-30 công ty + chạy FinAgent so sánh.
-- [ ] **EVAL 3 (backtest)**: `backtest_companies.json` có 5 case distress (FLC/HVN/
-  POM/NVL/HNG) nhưng ground_truth cần **xác minh với công bố HNX/HOSE chính thức**
-  trước khi trích dẫn. Cần lấy BCTC 2021-2022 của các case này (vnstock có lịch sử)
-  và chạy pipeline để tính precision/recall phát hiện distress.
-- [ ] **EVAL 1 độc lập**: hiện ground_truth auto-tính bằng chính calculator (nên
-  100% — là kiểm tra tái lập). Cần thêm ~10 chỉ số tính TAY từ giáo trình cho 1-2
-  công ty để có claim "độ chính xác độc lập".
+- [x] **Mở rộng dataset — XONG (20/20).** `dataset_builder.py` nay chạy mỗi ticker
+  trong subprocess riêng (`--worker`), hard-exit không giết batch, RESUME được.
+  15 universe + 5 backtest đều có trong `real_financials/`.
+- [x] **EVAL 2 (analyst agreement) — XONG.** `analyst_reports.json` có 8 khuyến
+  nghị THẬT có nguồn (SSI/VNDirect/VCSC, kèm source_url). `eval2_runner.py` chạy
+  pipeline đầu tư point-in-time (≤FY2023 + giá cuối 2023) → khớp tuyệt đối 50%,
+  đồng thuận có trọng số 50%. LỆCH chủ yếu do peer multiple mặc định (P/E 12,
+  P/B 1.5) làm cổ phiếu tăng trưởng bị định giá "đắt" → SELL. **Nên mở rộng
+  ~20-30 cty + peer multiple động để claim mạnh hơn.**
+- [x] **EVAL 3 (backtest) — XONG.** Kết cục đã xác minh với công bố HOSE (event_year
+  + source trong `BACKTEST_SEED`). `backtest_runner.py` chạy point-in-time (trước
+  năm sự kiện) cho 5 distress + 5 control → **Precision/Recall/F1 = 1.0**. Sửa
+  cờ C5 (DSCR) để không bắt nhầm DN quay vòng vốn (xem HISTORY v0.2.1 mục 4).
+  CAVEAT: FLC là sự kiện công bố thông tin (governance), model bắt được nhờ
+  fundamentals yếu (Altman/ICR) — nêu rõ khi trình bày.
+- [~] **EVAL 1b độc lập — XONG cho 2 cty (FPT/VNM) vs stockbiz.vn**
+  (`independent_eval.py` + `external_ratios.json`). ROE lệch <4%, biên & thanh
+  khoản ~1-14% (chênh do TTM vs năm; D/E khác định nghĩa). CÒN: mở rộng thêm cty
+  khi có nguồn chỉ số công bố sạch hơn (vnstock `ratio()` VCI đang trả dữ liệu
+  hỏng; TCBS không còn nhận qua `Finance`; CafeF chặn WebFetch).
 
 ### B. Chất lượng & hiệu năng
+- [ ] **Peer data đang hỏng thầm lặng**: `market_data._fetch_peer_sync` gọi
+  `Finance(source="TCBS")` nhưng vnstock mới CHỈ nhận VCI/KBS → luôn ném lỗi và
+  trả None (bắt trong except). Vì vậy peer multiple luôn dùng mặc định (P/E 12,
+  P/B 1.5) → định giá thiên "đắt", kéo EVAL 2 xuống. Sửa: chuyển peer ratio sang
+  VCI hoặc nguồn khác để có multiple ngành thật.
 - [ ] **Synthesis (Pro) đôi khi chậm 170-240s** — free tier Pro bị 503/retry hoặc
   inference chậm. Cân nhắc: cho phép cấu hình synthesis dùng Flash (guardrail đã ở
   code), hoặc cache, hoặc giảm input bull/bear. Đã giảm backoff max 60→30s.

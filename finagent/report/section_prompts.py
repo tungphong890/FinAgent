@@ -30,6 +30,11 @@ QUY TẮC CHUNG (áp dụng cho mọi section):
 - Không dùng ngôn ngữ mơ hồ ("có vẻ", "có thể cho thấy") — viết khẳng định có số liệu.
 - Viết tiếng Việt chuyên nghiệp, định dạng Markdown (heading cấp ###, bullet, bảng khi phù hợp).
 - KHÔNG lặp lại tiêu đề section (đã có sẵn), đi thẳng vào nội dung.
+- TUYỆT ĐỐI KHÔNG viết câu dẫn nhập hội thoại kiểu "Chắc chắn rồi", "Tất nhiên",
+  "Dưới đây là...", "Đây là phần...", "Theo yêu cầu của bạn". Bắt đầu NGAY bằng nội dung phân tích.
+- Văn phong khách quan ngôi thứ ba của báo cáo doanh nghiệp. KHÔNG xưng hô với người đọc
+  ("bạn", "quý vị"). Gọi dữ liệu là "dữ liệu được cung cấp"/"số liệu BCTC", KHÔNG phải "dữ liệu bạn cung cấp".
+- KHÔNG chèn dòng phân cách "***" hay "---" ở đầu nội dung.
 """
 
 # ---------------------------------------------------------------------------

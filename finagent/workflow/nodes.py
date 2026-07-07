@@ -54,6 +54,15 @@ async def ingestion_node(state: FinAgentState, config: RunnableConfig) -> dict:
 
     ticker = state.get("company_code")
     warnings: list[str] = []
+    # Point-in-time backtests (EVAL 3) pre-seed `vnstock_statements` with data
+    # trimmed to before the distress event; skip the live fetch so today's
+    # figures never leak in (look-ahead). `company_code` stays set so Altman
+    # still selects the listed-company variant.
+    if state.get("vnstock_statements"):
+        emit("ingestion", "info",
+             f"Dùng BCTC đã tiêm sẵn (point-in-time) — bỏ qua vnstock live")
+        emit("ingestion", "finished", "Sẵn sàng trích xuất")
+        return {"warnings": warnings}
     if ticker:
         emit("ingestion", "info", f"Lấy dữ liệu cho {ticker} từ vnstock")
         statements = await fetch_financial_statements(ticker)

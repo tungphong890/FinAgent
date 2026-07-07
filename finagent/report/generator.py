@@ -13,6 +13,7 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime
 from typing import Any, Optional
 
@@ -242,6 +243,59 @@ DETERMINISTIC_RENDERERS = {
 
 
 # ---------------------------------------------------------------------------
+# Output sanitising — Gemini tends to prepend a chatty preamble ("Chắc chắn
+# rồi, đây là...") and address the user in the second person ("dữ liệu bạn
+# cung cấp"), which reads as unprofessional in a corporate report. Prompt rules
+# reduce this but don't eliminate it, so we strip it deterministically.
+# ---------------------------------------------------------------------------
+_CHATTY_OPENER = re.compile(
+    r"^\s*(chắc chắn(\s+rồi)?|tất nhiên(\s+rồi)?|dĩ nhiên(\s+rồi)?|được(\s+thôi|\s+rồi)?"
+    r"|vâng|dạ|okay|ok|chào bạn|tuyệt vời|hẳn rồi|dưới đây (là|chính là)"
+    r"|sau đây (là|chính là)|đây (là|chính là))\b",
+    re.IGNORECASE)
+# markers proving a leading sentence is meta-commentary, not analysis content
+_META_MARKER = re.compile(
+    r"(bạn\s+(đã\s+|vừa\s+)?cung cấp|quý vị\s+(đã\s+|vừa\s+)?cung cấp"
+    r"|theo (yêu cầu|đúng yêu cầu)|tuân thủ|như (bạn\s+|)yêu cầu"
+    r"|dựa trên (dữ liệu|thông tin)\s+(bạn|quý vị|được|đã)"
+    r"|đây là (phần|báo cáo|nội dung|bản))",
+    re.IGNORECASE)
+_LEADING_RULE = re.compile(r"^\s*([*\-_]){3,}\s*(\n|$)")
+_SECOND_PERSON = [
+    (re.compile(r"\b(dữ liệu|số liệu|thông tin)\s+(mà\s+)?(bạn|quý vị)\s+"
+                r"(đã\s+|vừa\s+)?cung cấp", re.IGNORECASE), r"\1 được cung cấp"),
+    (re.compile(r"\b(bạn|quý vị)\s+(đã\s+|vừa\s+)?cung cấp", re.IGNORECASE),
+     "được cung cấp"),
+]
+
+
+def _strip_preamble(text: str) -> str:
+    """Remove conversational preamble, stray leading rules, and second-person
+    references to the reader from an LLM-generated section."""
+    text = text.strip()
+    for _ in range(3):                      # peel at most a few leading layers
+        text = text.strip()
+        m = _LEADING_RULE.match(text)
+        if m:                               # drop a leading "***" / "---" line
+            text = text[m.end():]
+            continue
+        para, _sep, rest = text.partition("\n\n")
+        first = para.strip()
+        # a leading paragraph is a preamble when it opens conversationally AND
+        # either carries meta-markers, ends with a colon, or is followed by a
+        # heading/rule (so we never eat a genuine analytical sentence).
+        if _CHATTY_OPENER.match(first) and (
+                _META_MARKER.search(first) or first.endswith(":")
+                or rest.lstrip().startswith(("#", "***", "---", "___"))):
+            text = rest
+            continue
+        break
+    for pattern, repl in _SECOND_PERSON:
+        text = pattern.sub(repl, text)
+    return text.strip()
+
+
+# ---------------------------------------------------------------------------
 # Generation
 # ---------------------------------------------------------------------------
 async def generate_section(spec: SectionSpec, blocks: dict[str, str],
@@ -256,13 +310,16 @@ async def generate_section(spec: SectionSpec, blocks: dict[str, str],
     prompt = (f"{spec.prompt}\n{COMMON_RULES}\n"
               f"=== DỮ LIỆU ĐẦU VÀO (nguồn số liệu duy nhất được phép dùng) ===\n{context}")
     system = ("Bạn là chuyên gia viết báo cáo phân tích tài chính chuyên nghiệp "
-              "bằng tiếng Việt. Chỉ dùng số liệu trong dữ liệu đầu vào.")
+              "bằng tiếng Việt. Chỉ dùng số liệu trong dữ liệu đầu vào. "
+              "Viết văn phong báo cáo doanh nghiệp khách quan, ngôi thứ ba; "
+              "bắt đầu ngay bằng nội dung, TUYỆT ĐỐI không có câu dẫn nhập hội thoại "
+              "và không xưng hô với người đọc.")
 
     response = await llm.generate(prompt, system=system, tier=spec.tier,
                                   temperature=0.2,
                                   max_tokens=settings.max_tokens_per_section)
     token_sink.append(response.usage_record(f"report:{spec.key}"))
-    text = response.text.strip()
+    text = _strip_preamble(response.text)
 
     word_count = len(text.split())
     if spec.min_words and word_count < spec.min_words * 0.8:
@@ -273,8 +330,9 @@ async def generate_section(spec: SectionSpec, blocks: dict[str, str],
                                       temperature=0.25,
                                       max_tokens=settings.max_tokens_per_section)
         token_sink.append(response.usage_record(f"report:{spec.key}:retry"))
-        if len(response.text.split()) > word_count:
-            text = response.text.strip()
+        retry_text = _strip_preamble(response.text)
+        if len(retry_text.split()) > word_count:
+            text = retry_text
     return text
 
 

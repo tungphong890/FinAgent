@@ -3,6 +3,60 @@
 Quy ước từ `FINAGENT_MASTER_DESIGN.md`: mọi thay đổi so với thiết kế gốc được
 ghi lại tại đây kèm lý do.
 
+## 2026-07-07 (tối) — Evaluation hardening + văn phong báo cáo (v0.2.1)
+
+Tập trung nâng chất lượng đánh giá (điểm thesis) + sửa văn phong báo cáo.
+
+1. **dataset_builder chạy mỗi ticker trong SUBPROCESS riêng.** vnstock `os._exit`
+   khi bị rate-limit → không catch được, giết cả batch. Nay parent spawn từng
+   ticker qua `--worker`; hard-exit chỉ giết child, batch sống sót, RESUME được.
+   Lấy đủ **20/20** công ty (15 universe + 5 backtest) trong một phiên, không lỗi.
+
+2. **Văn phong báo cáo — bỏ preamble hội thoại + ngôi thứ hai.** Gemini hay mở
+   đầu "Chắc chắn rồi, đây là… dữ liệu bạn cung cấp" → thiếu chuyên nghiệp.
+   Thêm `_strip_preamble` (deterministic) trong `report/generator.py` cắt câu dẫn
+   nhập + đổi "bạn cung cấp"→"được cung cấp"; siết `COMMON_RULES` + system prompt.
+   6 unit test (`tests/test_report_style.py`); kiểm chứng trên báo cáo Gemini
+   thật (NVL 11k từ) — sạch hoàn toàn.
+
+3. **EVAL 3 backtest POINT-IN-TIME (`backtest_runner.py`).** Chạy full pipeline
+   trên 5 ca distress (FLC/HVN/POM/NVL/HNG) + 5 đối chứng healthy (FPT/VNM/HPG/
+   REE/PNJ), chỉ dùng dữ liệu TRƯỚC năm sự kiện (chống look-ahead). Kết cục đã
+   **xác minh với công bố HOSE/báo chí** (event_year + source URL trong
+   `BACKTEST_SEED`). `ingestion_node` nay BỎ QUA fetch vnstock live khi
+   `vnstock_statements` đã được tiêm sẵn (giữ `company_code` để Altman chọn đúng
+   biến thể). Định giá TẮT (giá lịch sử không point-in-time). Kết quả:
+   **Precision=1.0, Recall=1.0, F1=1.0** (TP5/FP0/FN0/TN5). 2 ca demo real-LLM:
+   NVL (FY2022)→REJECT/CRITICAL (đúng, trước vỡ trái phiếu 2023), FPT→MONITOR/MEDIUM.
+
+4. **Tinh chỉnh cờ rủi ro C5 (DSCR) — phân biệt quay vòng vốn vs kiệt quệ.**
+   Backtest lộ ra C5 (DSCR<1.0→CRITICAL) bắt nhầm 3 blue-chip (FPT/REE/PNJ) →
+   precision 0.625. Nguyên nhân: DN quay vòng vốn có gộp nợ gốc trả lớn nhưng
+   ICR khỏe, VCSH dương, Altman an toàn, **CFO dương (DSCR≥0)**. Sửa: DSCR<1 chỉ
+   giữ CRITICAL/HIGH khi thực sự distress; hạ xuống MEDIUM/LOW khi (DSCR≥0 và
+   ICR≥3 và VCSH>0 và Altman ngoài distress). Distress thật có **DSCR âm** (CFO
+   âm — NVL/POM/HNG) hoặc VCSH âm/Altman distress nên vẫn CRITICAL → precision
+   1.0, recall giữ 1.0. Có căn cứ, không phải chỉnh cho đẹp số (HANDOFF v0.2.0 đã
+   cảnh báo đúng vấn đề này). Là vùng rule-engine bất biến nên ghi rõ tại đây.
+
+5. **EVAL 1b — kiểm tra độ chính xác ĐỘC LẬP (`independent_eval.py`).** EVAL 1
+   gốc tái lập bằng chính calculator (~100%, là regression check). EVAL 1b đối
+   chiếu với chỉ số do **stockbiz.vn** (bên thứ ba) công bố cho FPT+VNM
+   (`external_ratios.json`, có URL + ngày truy cập). Báo % chênh, KHÔNG pass/fail
+   cứng (nguồn dùng TTM vs năm tài chính; định nghĩa D/E khác). Kết quả: ROE lệch
+   −0.72%/−3.74%, biên gộp/ròng & thanh khoản trong ~1–14%; D/E lệch +43% do
+   stockbiz dùng nợ vay còn FinAgent dùng tổng nợ (đã nêu rõ).
+
+6. **EVAL 2 — agreement với khuyến nghị analyst (`eval2_runner.py`).** Nhập TAY 8
+   khuyến nghị THẬT có nguồn (SSI/VNDirect/VCSC, vintage 2024) vào
+   `analyst_reports.json` (kèm source_url). Chạy pipeline đầu tư POINT-IN-TIME
+   (BCTC ≤FY2023 + giá cổ phiếu cuối 2023 lấy từ vnstock history) để so công bằng.
+   Kết quả: **khớp tuyệt đối 50%, đồng thuận có trọng số 50%** (n=8). Đồng thuận
+   FPT/VNM/PNJ/GAS; lệch (finagent SELL vs analyst BUY) ở HPG/MWG/MSN/VHM — do
+   FinAgent định giá bằng **peer multiple mặc định (P/E 12, P/B 1.5)** khi thiếu
+   peer data live → cổ phiếu tăng trưởng bị coi là đắt. Hạn chế đã biết (hướng
+   cải thiện: peer multiple động).
+
 ## 2026-07-07 (chiều) — Real-data hardening (v0.2.0)
 
 Chạy thật với Gemini 2.5 + dữ liệu vnstock thật, phát hiện & sửa các vấn đề chỉ

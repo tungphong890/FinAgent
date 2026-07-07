@@ -224,12 +224,34 @@ class RiskAgent(BaseAgent):
 
         dscr = ratio(periods[-1], "debt_service_coverage") if periods else None
         if dscr is not None and dscr < 1.25:
-            severity = RiskLevel.CRITICAL if dscr < 1.0 else RiskLevel.HIGH
+            # A low DSCR is NOT distress when it merely reflects revolving-debt
+            # turnover: the firm has positive operating cash flow (dscr >= 0),
+            # comfortably covers interest (strong ICR), is solvent (positive
+            # equity) and is not in the Altman distress zone. Such companies
+            # roll large gross principal each year without difficulty (e.g.
+            # FPT/PNJ). Genuine distress instead shows a NEGATIVE DSCR (CFO
+            # burning cash) or pairs with negative equity / Altman distress —
+            # those keep the CRITICAL severity. (Diagnosed in EVAL 3 backtest.)
+            icr_now = ratio(periods[-1], "interest_coverage")
+            equity_now = latest.get("equity")
+            altman_zone = (scores.get("altman") or {}).get("zone")
+            revolving_not_distress = (
+                dscr >= 0 and icr_now is not None and icr_now >= 3.0
+                and equity_now is not None and equity_now > 0
+                and altman_zone != "distress")
+            if dscr < 1.0:
+                severity = RiskLevel.MEDIUM if revolving_not_distress else RiskLevel.CRITICAL
+            else:
+                severity = RiskLevel.LOW if revolving_not_distress else RiskLevel.HIGH
+            context = (" Tuy nhiên khả năng trả lãi (ICR) mạnh, vốn chủ sở hữu dương "
+                       "và Altman ngoài vùng nguy hiểm — DSCR thấp chủ yếu do quay vòng "
+                       "nợ gốc lớn trong kỳ, không phải dấu hiệu kiệt quệ."
+                       if revolving_not_distress else "")
             add("C5", "structural", severity,
                 f"DSCR dưới ngưỡng an toàn ({dscr:.2f})",
                 f"Dòng tiền HĐKD chỉ đáp ứng {dscr:.2f} lần nghĩa vụ nợ "
-                "(lãi + gốc đến hạn); ngưỡng ngân hàng thường yêu cầu ≥ 1.25.",
-                {"dscr": dscr},
+                f"(lãi + gốc đến hạn); ngưỡng ngân hàng thường yêu cầu ≥ 1.25.{context}",
+                {"dscr": dscr, "interest_coverage": icr_now},
                 "Nguồn trả nợ bổ sung ngoài CFO là gì?")
 
         # ═══ GROUP D — BUSINESS ═══

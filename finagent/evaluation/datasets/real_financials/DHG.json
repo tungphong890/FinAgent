@@ -1,0 +1,6582 @@
+{
+ "ticker": "DHG",
+ "industry": "dược phẩm",
+ "periods": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "statements": {
+  "balance_sheet": {
+   "2025": {
+    "total_current_assets": {
+     "name": "total_current_assets",
+     "value": 3888768378369.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN NGẮN HẠN",
+      "code": null,
+      "raw_value": 3888768378369.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_and_equivalents": {
+     "name": "cash_and_equivalents",
+     "value": 129895664996.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tiền và tương đương tiền",
+      "code": null,
+      "raw_value": 129895664996.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_investments": {
+     "name": "short_term_investments",
+     "value": 2024000000000.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư ngắn hạn",
+      "code": null,
+      "raw_value": 2024000000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_receivable": {
+     "name": "accounts_receivable",
+     "value": 684251160726.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Các khoản phải thu",
+      "code": null,
+      "raw_value": 684251160726.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "receivable_from_customers": {
+     "name": "receivable_from_customers",
+     "value": 615182622035.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải thu khách hàng",
+      "code": null,
+      "raw_value": 615182622035.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "inventory": {
+     "name": "inventory",
+     "value": 1024618562192.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Hàng tồn kho, ròng",
+      "code": null,
+      "raw_value": 1024618562192.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_current_assets": {
+     "name": "other_current_assets",
+     "value": 26002990455.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản lưu động khác",
+      "code": null,
+      "raw_value": 26002990455.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_assets": {
+     "name": "total_long_term_assets",
+     "value": 1285113250628.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN DÀI HẠN",
+      "code": null,
+      "raw_value": 1285113250628.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "fixed_assets": {
+     "name": "fixed_assets",
+     "value": 1142828934460.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản cố định",
+      "code": null,
+      "raw_value": 1142828934460.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "investment_property": {
+     "name": "investment_property",
+     "value": 29864239743.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Giá trị ròng tài sản đầu tư",
+      "code": null,
+      "raw_value": 29864239743.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_investments": {
+     "name": "long_term_investments",
+     "value": 4630000000.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư dài hạn",
+      "code": null,
+      "raw_value": 4630000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_assets": {
+     "name": "total_assets",
+     "value": 5173881628997.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TỔNG CỘNG TÀI SẢN",
+      "code": null,
+      "raw_value": 5173881628997.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_liabilities": {
+     "name": "total_liabilities",
+     "value": 1036616453045.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "NỢ PHẢI TRẢ",
+      "code": null,
+      "raw_value": 1036616453045.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_current_liabilities": {
+     "name": "total_current_liabilities",
+     "value": 965949656404.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ ngắn hạn",
+      "code": null,
+      "raw_value": 965949656404.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_debt": {
+     "name": "short_term_debt",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay ngắn hạn",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_payable": {
+     "name": "accounts_payable",
+     "value": 391630655164.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải trả người bán",
+      "code": null,
+      "raw_value": 391630655164.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_liabilities": {
+     "name": "total_long_term_liabilities",
+     "value": 70666796641.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ dài hạn",
+      "code": null,
+      "raw_value": 70666796641.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_debt": {
+     "name": "long_term_debt",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay dài hạn",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "equity": {
+     "name": "equity",
+     "value": 4137265175952.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn chủ sở hữu",
+      "code": null,
+      "raw_value": 4137265175952.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "charter_capital": {
+     "name": "charter_capital",
+     "value": 1307460710000.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn góp",
+      "code": null,
+      "raw_value": 1307460710000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "retained_earnings": {
+     "name": "retained_earnings",
+     "value": 1464902859980.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lãi chưa phân phối",
+      "code": null,
+      "raw_value": 1464902859980.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "goodwill": {
+     "name": "goodwill",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lợi thế thương mại",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2024": {
+    "total_current_assets": {
+     "name": "total_current_assets",
+     "value": 4604003766930.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN NGẮN HẠN",
+      "code": null,
+      "raw_value": 4604003766930.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_and_equivalents": {
+     "name": "cash_and_equivalents",
+     "value": 62857547612.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tiền và tương đương tiền",
+      "code": null,
+      "raw_value": 62857547612.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_investments": {
+     "name": "short_term_investments",
+     "value": 2745000000000.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư ngắn hạn",
+      "code": null,
+      "raw_value": 2745000000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_receivable": {
+     "name": "accounts_receivable",
+     "value": 656735934274.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Các khoản phải thu",
+      "code": null,
+      "raw_value": 656735934274.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "receivable_from_customers": {
+     "name": "receivable_from_customers",
+     "value": 556907648937.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải thu khách hàng",
+      "code": null,
+      "raw_value": 556907648937.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "inventory": {
+     "name": "inventory",
+     "value": 1115429265990.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Hàng tồn kho, ròng",
+      "code": null,
+      "raw_value": 1115429265990.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_current_assets": {
+     "name": "other_current_assets",
+     "value": 23981019054.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản lưu động khác",
+      "code": null,
+      "raw_value": 23981019054.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_assets": {
+     "name": "total_long_term_assets",
+     "value": 1355239509335.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN DÀI HẠN",
+      "code": null,
+      "raw_value": 1355239509335.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "fixed_assets": {
+     "name": "fixed_assets",
+     "value": 1195866733467.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản cố định",
+      "code": null,
+      "raw_value": 1195866733467.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "investment_property": {
+     "name": "investment_property",
+     "value": 30672622059.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Giá trị ròng tài sản đầu tư",
+      "code": null,
+      "raw_value": 30672622059.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_investments": {
+     "name": "long_term_investments",
+     "value": 4437500000.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư dài hạn",
+      "code": null,
+      "raw_value": 4437500000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_assets": {
+     "name": "total_assets",
+     "value": 5959243276265.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TỔNG CỘNG TÀI SẢN",
+      "code": null,
+      "raw_value": 5959243276265.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_liabilities": {
+     "name": "total_liabilities",
+     "value": 1864488178296.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "NỢ PHẢI TRẢ",
+      "code": null,
+      "raw_value": 1864488178296.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_current_liabilities": {
+     "name": "total_current_liabilities",
+     "value": 1790292694239.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ ngắn hạn",
+      "code": null,
+      "raw_value": 1790292694239.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_debt": {
+     "name": "short_term_debt",
+     "value": 649913916414.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay ngắn hạn",
+      "code": null,
+      "raw_value": 649913916414.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_payable": {
+     "name": "accounts_payable",
+     "value": 167297346734.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải trả người bán",
+      "code": null,
+      "raw_value": 167297346734.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_liabilities": {
+     "name": "total_long_term_liabilities",
+     "value": 74195484057.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ dài hạn",
+      "code": null,
+      "raw_value": 74195484057.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_debt": {
+     "name": "long_term_debt",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay dài hạn",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "equity": {
+     "name": "equity",
+     "value": 4094755097969.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn chủ sở hữu",
+      "code": null,
+      "raw_value": 4094755097969.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "charter_capital": {
+     "name": "charter_capital",
+     "value": 1307460710000.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn góp",
+      "code": null,
+      "raw_value": 1307460710000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "retained_earnings": {
+     "name": "retained_earnings",
+     "value": 322392781997.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lãi chưa phân phối",
+      "code": null,
+      "raw_value": 322392781997.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "goodwill": {
+     "name": "goodwill",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lợi thế thương mại",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2023": {
+    "total_current_assets": {
+     "name": "total_current_assets",
+     "value": 4642192911354.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN NGẮN HẠN",
+      "code": null,
+      "raw_value": 4642192911354.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_and_equivalents": {
+     "name": "cash_and_equivalents",
+     "value": 94134026358.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tiền và tương đương tiền",
+      "code": null,
+      "raw_value": 94134026358.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_investments": {
+     "name": "short_term_investments",
+     "value": 2230000000000.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư ngắn hạn",
+      "code": null,
+      "raw_value": 2230000000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_receivable": {
+     "name": "accounts_receivable",
+     "value": 720853339751.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Các khoản phải thu",
+      "code": null,
+      "raw_value": 720853339751.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "receivable_from_customers": {
+     "name": "receivable_from_customers",
+     "value": 564316568263.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải thu khách hàng",
+      "code": null,
+      "raw_value": 564316568263.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "inventory": {
+     "name": "inventory",
+     "value": 1534636314655.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Hàng tồn kho, ròng",
+      "code": null,
+      "raw_value": 1534636314655.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_current_assets": {
+     "name": "other_current_assets",
+     "value": 62569230590.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản lưu động khác",
+      "code": null,
+      "raw_value": 62569230590.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_assets": {
+     "name": "total_long_term_assets",
+     "value": 1468281309218.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN DÀI HẠN",
+      "code": null,
+      "raw_value": 1468281309218.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "fixed_assets": {
+     "name": "fixed_assets",
+     "value": 816151349895.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản cố định",
+      "code": null,
+      "raw_value": 816151349895.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "investment_property": {
+     "name": "investment_property",
+     "value": 31481004375.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Giá trị ròng tài sản đầu tư",
+      "code": null,
+      "raw_value": 31481004375.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_investments": {
+     "name": "long_term_investments",
+     "value": 4175000000.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư dài hạn",
+      "code": null,
+      "raw_value": 4175000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_assets": {
+     "name": "total_assets",
+     "value": 6110474220572.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TỔNG CỘNG TÀI SẢN",
+      "code": null,
+      "raw_value": 6110474220572.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_liabilities": {
+     "name": "total_liabilities",
+     "value": 1257539546302.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "NỢ PHẢI TRẢ",
+      "code": null,
+      "raw_value": 1257539546302.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_current_liabilities": {
+     "name": "total_current_liabilities",
+     "value": 1189241981081.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ ngắn hạn",
+      "code": null,
+      "raw_value": 1189241981081.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_debt": {
+     "name": "short_term_debt",
+     "value": 572164547560.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay ngắn hạn",
+      "code": null,
+      "raw_value": 572164547560.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_payable": {
+     "name": "accounts_payable",
+     "value": 217976497330.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải trả người bán",
+      "code": null,
+      "raw_value": 217976497330.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_liabilities": {
+     "name": "total_long_term_liabilities",
+     "value": 68297565221.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ dài hạn",
+      "code": null,
+      "raw_value": 68297565221.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_debt": {
+     "name": "long_term_debt",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay dài hạn",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "equity": {
+     "name": "equity",
+     "value": 4852934674270.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn chủ sở hữu",
+      "code": null,
+      "raw_value": 4852934674270.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "charter_capital": {
+     "name": "charter_capital",
+     "value": 1307460710000.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn góp",
+      "code": null,
+      "raw_value": 1307460710000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "retained_earnings": {
+     "name": "retained_earnings",
+     "value": 1080572358298.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lãi chưa phân phối",
+      "code": null,
+      "raw_value": 1080572358298.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "goodwill": {
+     "name": "goodwill",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lợi thế thương mại",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2022": {
+    "total_current_assets": {
+     "name": "total_current_assets",
+     "value": 4218772327716.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN NGẮN HẠN",
+      "code": null,
+      "raw_value": 4218772327716.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_and_equivalents": {
+     "name": "cash_and_equivalents",
+     "value": 34017813791.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tiền và tương đương tiền",
+      "code": null,
+      "raw_value": 34017813791.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_investments": {
+     "name": "short_term_investments",
+     "value": 2355000000000.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư ngắn hạn",
+      "code": null,
+      "raw_value": 2355000000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_receivable": {
+     "name": "accounts_receivable",
+     "value": 550503358957.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Các khoản phải thu",
+      "code": null,
+      "raw_value": 550503358957.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "receivable_from_customers": {
+     "name": "receivable_from_customers",
+     "value": 320497731135.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải thu khách hàng",
+      "code": null,
+      "raw_value": 320497731135.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "inventory": {
+     "name": "inventory",
+     "value": 1250833919138.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Hàng tồn kho, ròng",
+      "code": null,
+      "raw_value": 1250833919138.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_current_assets": {
+     "name": "other_current_assets",
+     "value": 28417235830.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản lưu động khác",
+      "code": null,
+      "raw_value": 28417235830.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_assets": {
+     "name": "total_long_term_assets",
+     "value": 949414175129.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TÀI SẢN DÀI HẠN",
+      "code": null,
+      "raw_value": 949414175129.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "fixed_assets": {
+     "name": "fixed_assets",
+     "value": 787387089074.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Tài sản cố định",
+      "code": null,
+      "raw_value": 787387089074.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "investment_property": {
+     "name": "investment_property",
+     "value": 14308981880.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Giá trị ròng tài sản đầu tư",
+      "code": null,
+      "raw_value": 14308981880.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_investments": {
+     "name": "long_term_investments",
+     "value": 3860000000.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Đầu tư dài hạn",
+      "code": null,
+      "raw_value": 3860000000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_assets": {
+     "name": "total_assets",
+     "value": 5168186502845.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "TỔNG CỘNG TÀI SẢN",
+      "code": null,
+      "raw_value": 5168186502845.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_liabilities": {
+     "name": "total_liabilities",
+     "value": 876649599388.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "NỢ PHẢI TRẢ",
+      "code": null,
+      "raw_value": 876649599388.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_current_liabilities": {
+     "name": "total_current_liabilities",
+     "value": 811536702268.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ ngắn hạn",
+      "code": null,
+      "raw_value": 811536702268.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "short_term_debt": {
+     "name": "short_term_debt",
+     "value": 114723409074.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay ngắn hạn",
+      "code": null,
+      "raw_value": 114723409074.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "accounts_payable": {
+     "name": "accounts_payable",
+     "value": 364379191011.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Phải trả người bán",
+      "code": null,
+      "raw_value": 364379191011.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "total_long_term_liabilities": {
+     "name": "total_long_term_liabilities",
+     "value": 65112897120.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Nợ dài hạn",
+      "code": null,
+      "raw_value": 65112897120.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "long_term_debt": {
+     "name": "long_term_debt",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vay dài hạn",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "equity": {
+     "name": "equity",
+     "value": 4291536903457.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn chủ sở hữu",
+      "code": null,
+      "raw_value": 4291536903457.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "charter_capital": {
+     "name": "charter_capital",
+     "value": 1307460710000.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Vốn góp",
+      "code": null,
+      "raw_value": 1307460710000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "retained_earnings": {
+     "name": "retained_earnings",
+     "value": 1018364345675.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lãi chưa phân phối",
+      "code": null,
+      "raw_value": 1018364345675.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "goodwill": {
+     "name": "goodwill",
+     "value": 0.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Bảng cân đối kế toán (vnstock)",
+      "line_item": "Lợi thế thương mại",
+      "code": null,
+      "raw_value": 0.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   }
+  },
+  "income_statement": {
+   "2025": {
+    "gross_revenue": {
+     "name": "gross_revenue",
+     "value": 6136905368338.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu bán hàng và cung cấp dịch vụ",
+      "code": null,
+      "raw_value": 6136905368338.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue_deductions": {
+     "name": "revenue_deductions",
+     "value": -869942684288.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Các khoản giảm trừ doanh thu",
+      "code": null,
+      "raw_value": -869942684288.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue": {
+     "name": "revenue",
+     "value": 5266962684050.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu thuần",
+      "code": null,
+      "raw_value": 5266962684050.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cogs": {
+     "name": "cogs",
+     "value": 2760593928931.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Giá vốn hàng bán",
+      "code": null,
+      "raw_value": 2760593928931.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "gross_profit": {
+     "name": "gross_profit",
+     "value": 2506368755119.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận gộp",
+      "code": null,
+      "raw_value": 2506368755119.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_income": {
+     "name": "financial_income",
+     "value": 133235749052.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu hoạt động tài chính",
+      "code": null,
+      "raw_value": 133235749052.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_expenses": {
+     "name": "financial_expenses",
+     "value": 81590241255.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí tài chính",
+      "code": null,
+      "raw_value": 81590241255.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "interest_expense": {
+     "name": "interest_expense",
+     "value": 25635277644.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí lãi vay",
+      "code": null,
+      "raw_value": 25635277644.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "selling_expenses": {
+     "name": "selling_expenses",
+     "value": 1157316021444.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí bán hàng",
+      "code": null,
+      "raw_value": 1157316021444.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "admin_expenses": {
+     "name": "admin_expenses",
+     "value": 396384204006.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí quản lý doanh nghiệp",
+      "code": null,
+      "raw_value": 396384204006.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "operating_profit": {
+     "name": "operating_profit",
+     "value": 1004314037466.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) từ hoạt động kinh doanh",
+      "code": null,
+      "raw_value": 1004314037466.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_profit": {
+     "name": "other_profit",
+     "value": -17714770289.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Thu nhập khác, ròng",
+      "code": null,
+      "raw_value": -17714770289.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "ebt": {
+     "name": "ebt",
+     "value": 986599267177.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) trước thuế",
+      "code": null,
+      "raw_value": 986599267177.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "tax_expense": {
+     "name": "tax_expense",
+     "value": 134245159595.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí thuế thu nhập doanh nghiệp",
+      "code": null,
+      "raw_value": 134245159595.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit": {
+     "name": "net_profit",
+     "value": 852354107582.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) thuần sau thuế",
+      "code": null,
+      "raw_value": 852354107582.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit_parent": {
+     "name": "net_profit_parent",
+     "value": 852354107582.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận của Cổ đông của Công ty mẹ",
+      "code": null,
+      "raw_value": 852354107582.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "basic_eps": {
+     "name": "basic_eps",
+     "value": 6308.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi cơ bản trên cổ phiếu (VND)",
+      "code": null,
+      "raw_value": 6308.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2024": {
+    "gross_revenue": {
+     "name": "gross_revenue",
+     "value": 5714422855630.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu bán hàng và cung cấp dịch vụ",
+      "code": null,
+      "raw_value": 5714422855630.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue_deductions": {
+     "name": "revenue_deductions",
+     "value": -829555200538.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Các khoản giảm trừ doanh thu",
+      "code": null,
+      "raw_value": -829555200538.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue": {
+     "name": "revenue",
+     "value": 4884867655092.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu thuần",
+      "code": null,
+      "raw_value": 4884867655092.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cogs": {
+     "name": "cogs",
+     "value": 2747101521942.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Giá vốn hàng bán",
+      "code": null,
+      "raw_value": 2747101521942.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "gross_profit": {
+     "name": "gross_profit",
+     "value": 2137766133150.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận gộp",
+      "code": null,
+      "raw_value": 2137766133150.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_income": {
+     "name": "financial_income",
+     "value": 148119966008.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu hoạt động tài chính",
+      "code": null,
+      "raw_value": 148119966008.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_expenses": {
+     "name": "financial_expenses",
+     "value": 89739210554.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí tài chính",
+      "code": null,
+      "raw_value": 89739210554.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "interest_expense": {
+     "name": "interest_expense",
+     "value": 24810529888.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí lãi vay",
+      "code": null,
+      "raw_value": 24810529888.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "selling_expenses": {
+     "name": "selling_expenses",
+     "value": 904667099165.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí bán hàng",
+      "code": null,
+      "raw_value": 904667099165.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "admin_expenses": {
+     "name": "admin_expenses",
+     "value": 312823418686.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí quản lý doanh nghiệp",
+      "code": null,
+      "raw_value": 312823418686.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "operating_profit": {
+     "name": "operating_profit",
+     "value": 978656370753.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) từ hoạt động kinh doanh",
+      "code": null,
+      "raw_value": 978656370753.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_profit": {
+     "name": "other_profit",
+     "value": -74171803937.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Thu nhập khác, ròng",
+      "code": null,
+      "raw_value": -74171803937.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "ebt": {
+     "name": "ebt",
+     "value": 904484566816.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) trước thuế",
+      "code": null,
+      "raw_value": 904484566816.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "tax_expense": {
+     "name": "tax_expense",
+     "value": 128499066600.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí thuế thu nhập doanh nghiệp",
+      "code": null,
+      "raw_value": 128499066600.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit": {
+     "name": "net_profit",
+     "value": 775985500216.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) thuần sau thuế",
+      "code": null,
+      "raw_value": 775985500216.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit_parent": {
+     "name": "net_profit_parent",
+     "value": 775985500216.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận của Cổ đông của Công ty mẹ",
+      "code": null,
+      "raw_value": 775985500216.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "basic_eps": {
+     "name": "basic_eps",
+     "value": 5763.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi cơ bản trên cổ phiếu (VND)",
+      "code": null,
+      "raw_value": 5763.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2023": {
+    "gross_revenue": {
+     "name": "gross_revenue",
+     "value": 5767734511921.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu bán hàng và cung cấp dịch vụ",
+      "code": null,
+      "raw_value": 5767734511921.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue_deductions": {
+     "name": "revenue_deductions",
+     "value": -752339471200.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Các khoản giảm trừ doanh thu",
+      "code": null,
+      "raw_value": -752339471200.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue": {
+     "name": "revenue",
+     "value": 5015395040721.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu thuần",
+      "code": null,
+      "raw_value": 5015395040721.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cogs": {
+     "name": "cogs",
+     "value": 2671849997386.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Giá vốn hàng bán",
+      "code": null,
+      "raw_value": 2671849997386.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "gross_profit": {
+     "name": "gross_profit",
+     "value": 2343545043335.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận gộp",
+      "code": null,
+      "raw_value": 2343545043335.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_income": {
+     "name": "financial_income",
+     "value": 217890286468.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu hoạt động tài chính",
+      "code": null,
+      "raw_value": 217890286468.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_expenses": {
+     "name": "financial_expenses",
+     "value": 90909165233.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí tài chính",
+      "code": null,
+      "raw_value": 90909165233.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "interest_expense": {
+     "name": "interest_expense",
+     "value": 29529505062.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí lãi vay",
+      "code": null,
+      "raw_value": 29529505062.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "selling_expenses": {
+     "name": "selling_expenses",
+     "value": 978424470755.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí bán hàng",
+      "code": null,
+      "raw_value": 978424470755.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "admin_expenses": {
+     "name": "admin_expenses",
+     "value": 312839173012.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí quản lý doanh nghiệp",
+      "code": null,
+      "raw_value": 312839173012.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "operating_profit": {
+     "name": "operating_profit",
+     "value": 1179262520803.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) từ hoạt động kinh doanh",
+      "code": null,
+      "raw_value": 1179262520803.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_profit": {
+     "name": "other_profit",
+     "value": -20088135719.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Thu nhập khác, ròng",
+      "code": null,
+      "raw_value": -20088135719.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "ebt": {
+     "name": "ebt",
+     "value": 1159174385084.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) trước thuế",
+      "code": null,
+      "raw_value": 1159174385084.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "tax_expense": {
+     "name": "tax_expense",
+     "value": 108511726389.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí thuế thu nhập doanh nghiệp",
+      "code": null,
+      "raw_value": 108511726389.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit": {
+     "name": "net_profit",
+     "value": 1050662658695.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) thuần sau thuế",
+      "code": null,
+      "raw_value": 1050662658695.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit_parent": {
+     "name": "net_profit_parent",
+     "value": 1050662658695.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận của Cổ đông của Công ty mẹ",
+      "code": null,
+      "raw_value": 1050662658695.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "basic_eps": {
+     "name": "basic_eps",
+     "value": 7780.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi cơ bản trên cổ phiếu (VND)",
+      "code": null,
+      "raw_value": 7780.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2022": {
+    "gross_revenue": {
+     "name": "gross_revenue",
+     "value": 5181739797774.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu bán hàng và cung cấp dịch vụ",
+      "code": null,
+      "raw_value": 5181739797774.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue_deductions": {
+     "name": "revenue_deductions",
+     "value": -505723789947.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Các khoản giảm trừ doanh thu",
+      "code": null,
+      "raw_value": -505723789947.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "revenue": {
+     "name": "revenue",
+     "value": 4676016007827.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu thuần",
+      "code": null,
+      "raw_value": 4676016007827.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cogs": {
+     "name": "cogs",
+     "value": 2418521064699.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Giá vốn hàng bán",
+      "code": null,
+      "raw_value": 2418521064699.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "gross_profit": {
+     "name": "gross_profit",
+     "value": 2257494943128.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận gộp",
+      "code": null,
+      "raw_value": 2257494943128.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_income": {
+     "name": "financial_income",
+     "value": 137142907707.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Doanh thu hoạt động tài chính",
+      "code": null,
+      "raw_value": 137142907707.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "financial_expenses": {
+     "name": "financial_expenses",
+     "value": 101162960616.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí tài chính",
+      "code": null,
+      "raw_value": 101162960616.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "interest_expense": {
+     "name": "interest_expense",
+     "value": 12558694966.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí lãi vay",
+      "code": null,
+      "raw_value": 12558694966.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "selling_expenses": {
+     "name": "selling_expenses",
+     "value": 913204497923.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí bán hàng",
+      "code": null,
+      "raw_value": 913204497923.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "admin_expenses": {
+     "name": "admin_expenses",
+     "value": 268212758590.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí quản lý doanh nghiệp",
+      "code": null,
+      "raw_value": 268212758590.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "operating_profit": {
+     "name": "operating_profit",
+     "value": 1112057633706.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) từ hoạt động kinh doanh",
+      "code": null,
+      "raw_value": 1112057633706.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "other_profit": {
+     "name": "other_profit",
+     "value": -12444314770.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Thu nhập khác, ròng",
+      "code": null,
+      "raw_value": -12444314770.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "ebt": {
+     "name": "ebt",
+     "value": 1099613318936.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) trước thuế",
+      "code": null,
+      "raw_value": 1099613318936.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "tax_expense": {
+     "name": "tax_expense",
+     "value": 111158672864.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Chi phí thuế thu nhập doanh nghiệp",
+      "code": null,
+      "raw_value": 111158672864.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit": {
+     "name": "net_profit",
+     "value": 988454646072.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi/(lỗ) thuần sau thuế",
+      "code": null,
+      "raw_value": 988454646072.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_profit_parent": {
+     "name": "net_profit_parent",
+     "value": 988454646072.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lợi nhuận của Cổ đông của Công ty mẹ",
+      "code": null,
+      "raw_value": 988454646072.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "basic_eps": {
+     "name": "basic_eps",
+     "value": 7318.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo KQKD (vnstock)",
+      "line_item": "Lãi cơ bản trên cổ phiếu (VND)",
+      "code": null,
+      "raw_value": 7318.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   }
+  },
+  "cash_flow_statement": {
+   "2025": {
+    "depreciation": {
+     "name": "depreciation",
+     "value": 119007964694.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Khấu hao TSCĐ và BĐSĐT",
+      "code": null,
+      "raw_value": 119007964694.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfo": {
+     "name": "cfo",
+     "value": 1212967705385.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền tệ ròng từ các hoạt động sản xuất kinh doanh",
+      "code": null,
+      "raw_value": 1212967705385.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "capex": {
+     "name": "capex",
+     "value": -31136402852.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+      "code": null,
+      "raw_value": -31136402852.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfi": {
+     "name": "cfi",
+     "value": 811731248972.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+      "code": null,
+      "raw_value": 811731248972.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_proceeds": {
+     "name": "debt_proceeds",
+     "value": 1321447304923.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền thu được các khoản đi vay",
+      "code": null,
+      "raw_value": 1321447304923.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_repayment": {
+     "name": "debt_repayment",
+     "value": -1971361221337.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền trả nợ gốc vay",
+      "code": null,
+      "raw_value": -1971361221337.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "dividends_paid": {
+     "name": "dividends_paid",
+     "value": -1307460710000.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+      "code": null,
+      "raw_value": -1307460710000.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cff": {
+     "name": "cff",
+     "value": -1957374626414.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+      "code": null,
+      "raw_value": -1957374626414.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_cash_change": {
+     "name": "net_cash_change",
+     "value": 67324327943.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần trong kỳ",
+      "code": null,
+      "raw_value": 67324327943.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_end_of_period": {
+     "name": "cash_end_of_period",
+     "value": 129895664996.0,
+     "unit": "VND",
+     "period": "2025",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền và tương đương tiền cuối kỳ",
+      "code": null,
+      "raw_value": 129895664996.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2024": {
+    "depreciation": {
+     "name": "depreciation",
+     "value": 169695469422.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Khấu hao TSCĐ và BĐSĐT",
+      "code": null,
+      "raw_value": 169695469422.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfo": {
+     "name": "cfo",
+     "value": 1317583405328.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền tệ ròng từ các hoạt động sản xuất kinh doanh",
+      "code": null,
+      "raw_value": 1317583405328.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "capex": {
+     "name": "capex",
+     "value": -88704714502.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+      "code": null,
+      "raw_value": -88704714502.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfi": {
+     "name": "cfi",
+     "value": -445951194424.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+      "code": null,
+      "raw_value": -445951194424.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_proceeds": {
+     "name": "debt_proceeds",
+     "value": 1708084671223.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền thu được các khoản đi vay",
+      "code": null,
+      "raw_value": 1708084671223.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_repayment": {
+     "name": "debt_repayment",
+     "value": -1630335302369.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền trả nợ gốc vay",
+      "code": null,
+      "raw_value": -1630335302369.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "dividends_paid": {
+     "name": "dividends_paid",
+     "value": -980595532500.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+      "code": null,
+      "raw_value": -980595532500.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cff": {
+     "name": "cff",
+     "value": -902846163646.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+      "code": null,
+      "raw_value": -902846163646.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_cash_change": {
+     "name": "net_cash_change",
+     "value": -31213952742.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần trong kỳ",
+      "code": null,
+      "raw_value": -31213952742.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_end_of_period": {
+     "name": "cash_end_of_period",
+     "value": 62857547612.0,
+     "unit": "VND",
+     "period": "2024",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền và tương đương tiền cuối kỳ",
+      "code": null,
+      "raw_value": 62857547612.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2023": {
+    "depreciation": {
+     "name": "depreciation",
+     "value": 88703980639.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Khấu hao TSCĐ và BĐSĐT",
+      "code": null,
+      "raw_value": 88703980639.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfo": {
+     "name": "cfo",
+     "value": 240171214767.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền tệ ròng từ các hoạt động sản xuất kinh doanh",
+      "code": null,
+      "raw_value": 240171214767.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "capex": {
+     "name": "capex",
+     "value": -486342533930.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+      "code": null,
+      "raw_value": -486342533930.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfi": {
+     "name": "cfi",
+     "value": -179819151691.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+      "code": null,
+      "raw_value": -179819151691.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_proceeds": {
+     "name": "debt_proceeds",
+     "value": 1524390415627.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền thu được các khoản đi vay",
+      "code": null,
+      "raw_value": 1524390415627.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_repayment": {
+     "name": "debt_repayment",
+     "value": -1066949277141.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền trả nợ gốc vay",
+      "code": null,
+      "raw_value": -1066949277141.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "dividends_paid": {
+     "name": "dividends_paid",
+     "value": -457611248500.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+      "code": null,
+      "raw_value": -457611248500.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cff": {
+     "name": "cff",
+     "value": -170110014.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+      "code": null,
+      "raw_value": -170110014.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_cash_change": {
+     "name": "net_cash_change",
+     "value": 60181953062.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần trong kỳ",
+      "code": null,
+      "raw_value": 60181953062.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_end_of_period": {
+     "name": "cash_end_of_period",
+     "value": 94134026358.0,
+     "unit": "VND",
+     "period": "2023",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền và tương đương tiền cuối kỳ",
+      "code": null,
+      "raw_value": 94134026358.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   },
+   "2022": {
+    "depreciation": {
+     "name": "depreciation",
+     "value": 81001086959.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Khấu hao TSCĐ và BĐSĐT",
+      "code": null,
+      "raw_value": 81001086959.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfo": {
+     "name": "cfo",
+     "value": 901284606303.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền tệ ròng từ các hoạt động sản xuất kinh doanh",
+      "code": null,
+      "raw_value": 901284606303.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "capex": {
+     "name": "capex",
+     "value": -233991633058.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền chi để mua sắm, xây dựng TSCĐ và các tài sản dài hạn khác",
+      "code": null,
+      "raw_value": -233991633058.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cfi": {
+     "name": "cfi",
+     "value": -353729152479.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động đầu tư",
+      "code": null,
+      "raw_value": -353729152479.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_proceeds": {
+     "name": "debt_proceeds",
+     "value": 737940850410.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền thu được các khoản đi vay",
+      "code": null,
+      "raw_value": 737940850410.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "debt_repayment": {
+     "name": "debt_repayment",
+     "value": -830608618329.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền trả nợ gốc vay",
+      "code": null,
+      "raw_value": -830608618329.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "dividends_paid": {
+     "name": "dividends_paid",
+     "value": -457611248500.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Cổ tức, lợi nhuận đã trả cho chủ sở hữu",
+      "code": null,
+      "raw_value": -457611248500.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cff": {
+     "name": "cff",
+     "value": -550279016419.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần từ hoạt động tài chính",
+      "code": null,
+      "raw_value": -550279016419.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "net_cash_change": {
+     "name": "net_cash_change",
+     "value": -2723562595.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Lưu chuyển tiền thuần trong kỳ",
+      "code": null,
+      "raw_value": -2723562595.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    },
+    "cash_end_of_period": {
+     "name": "cash_end_of_period",
+     "value": 34017813791.0,
+     "unit": "VND",
+     "period": "2022",
+     "source": {
+      "document_name": "vnstock (VCI)",
+      "page_number": null,
+      "section": "Báo cáo LCTT (vnstock)",
+      "line_item": "Tiền và tương đương tiền cuối kỳ",
+      "code": null,
+      "raw_value": 34017813791.0,
+      "unit": "VND"
+     },
+     "confidence": 0.95
+    }
+   }
+  }
+ },
+ "market_data": {
+  "ticker": "DHG",
+  "price": 93400.0,
+  "price_date": "2026-07-07 00:00:00",
+  "price_52w_high": 104600.0,
+  "price_52w_low": 91860.0,
+  "avg_volume_3m": 12256.863636363636,
+  "shares_outstanding": 130746071.0,
+  "market_cap": 12211683031400.0,
+  "source": {
+   "document_name": "vnstock (VCI)",
+   "page_number": null,
+   "section": "quote.history",
+   "line_item": "close DHG",
+   "code": null,
+   "raw_value": 93400.0,
+   "unit": "VND"
+  }
+ },
+ "computed_ratios": {
+  "2022": {
+   "current_ratio": {
+    "name": "current_ratio",
+    "name_vi": "Hệ số thanh toán hiện hành",
+    "group": "liquidity",
+    "value": 5.198498497881618,
+    "unit": "ratio",
+    "period": "2022",
+    "formula": "Tài sản ngắn hạn / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4218772327716.0,
+     "total_current_liabilities": 811536702268.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "negative",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "quick_ratio": {
+    "name": "quick_ratio",
+    "name_vi": "Hệ số thanh toán nhanh",
+    "group": "liquidity",
+    "value": 3.6571832183110247,
+    "unit": "ratio",
+    "period": "2022",
+    "formula": "(Tài sản ngắn hạn - Hàng tồn kho) / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4218772327716.0,
+     "inventory": 1250833919138.0,
+     "total_current_liabilities": 811536702268.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_ratio": {
+    "name": "cash_ratio",
+    "name_vi": "Hệ số thanh toán tức thời",
+    "group": "liquidity",
+    "value": 0.04191777611034779,
+    "unit": "ratio",
+    "period": "2022",
+    "formula": "Tiền và tương đương tiền / Nợ ngắn hạn",
+    "inputs": {
+     "cash_and_equivalents": 34017813791.0,
+     "total_current_liabilities": 811536702268.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "critical",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_cash_ratio": {
+    "name": "operating_cash_ratio",
+    "name_vi": "Tỷ số dòng tiền HĐKD / Nợ ngắn hạn",
+    "group": "liquidity",
+    "value": 1.1105900740954557,
+    "unit": "ratio",
+    "period": "2022",
+    "formula": "CFO / Nợ ngắn hạn",
+    "inputs": {
+     "cfo": 901284606303.0,
+     "total_current_liabilities": 811536702268.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Quan trọng hơn current ratio vì dựa trên dòng tiền thực"
+   },
+   "working_capital": {
+    "name": "working_capital",
+    "name_vi": "Vốn lưu động ròng",
+    "group": "liquidity",
+    "value": 3407235625448.0,
+    "unit": "VND",
+    "period": "2022",
+    "formula": "Tài sản ngắn hạn - Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4218772327716.0,
+     "total_current_liabilities": 811536702268.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "gross_profit_margin": {
+    "name": "gross_profit_margin",
+    "name_vi": "Biên lợi nhuận gộp",
+    "group": "profitability",
+    "value": 0.48278169692945183,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Lợi nhuận gộp / Doanh thu thuần",
+    "inputs": {
+     "gross_profit": 2257494943128.0,
+     "revenue": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_profit_margin": {
+    "name": "operating_profit_margin",
+    "name_vi": "Biên lợi nhuận hoạt động",
+    "group": "profitability",
+    "value": 0.23782160536759717,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Lợi nhuận thuần từ HĐKD / Doanh thu thuần",
+    "inputs": {
+     "operating_profit": 1112057633706.0,
+     "revenue": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_margin": {
+    "name": "net_profit_margin",
+    "name_vi": "Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.2113882083417731,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 988454646072.0,
+     "revenue": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ebitda_margin": {
+    "name": "ebitda_margin",
+    "name_vi": "Biên EBITDA",
+    "group": "profitability",
+    "value": 0.2551687374174499,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "EBITDA / Doanh thu thuần (EBITDA = EBT + lãi vay + khấu hao)",
+    "inputs": {
+     "ebitda": 1193173100861.0,
+     "revenue": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roa": {
+    "name": "roa",
+    "name_vi": "Tỷ suất sinh lời trên tổng tài sản (ROA)",
+    "group": "profitability",
+    "value": 0.19125754179495502,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Lợi nhuận sau thuế / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 988454646072.0,
+     "avg_total_assets": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roe": {
+    "name": "roe",
+    "name_vi": "Tỷ suất sinh lời trên vốn chủ sở hữu (ROE)",
+    "group": "profitability",
+    "value": 0.23032649335387548,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Lợi nhuận sau thuế / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "net_profit": 988454646072.0,
+     "avg_equity": 4291536903457.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roce": {
+    "name": "roce",
+    "name_vi": "Tỷ suất sinh lời trên vốn sử dụng (ROCE)",
+    "group": "profitability",
+    "value": 0.255281481140555,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "EBIT / (Tổng tài sản - Nợ ngắn hạn)",
+    "inputs": {
+     "ebit": 1112172013902.0,
+     "total_assets": 5168186502845.0,
+     "total_current_liabilities": 811536702268.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_net_margin": {
+    "name": "dupont_net_margin",
+    "name_vi": "DuPont — Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.2113882083417731,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 988454646072.0,
+     "revenue": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_asset_turnover": {
+    "name": "dupont_asset_turnover",
+    "name_vi": "DuPont — Vòng quay tài sản",
+    "group": "profitability",
+    "value": 0.904769207777802,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 4676016007827.0,
+     "avg_total_assets": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_leverage": {
+    "name": "dupont_leverage",
+    "name_vi": "DuPont — Đòn bẩy tài chính",
+    "group": "profitability",
+    "value": 1.204274044266478,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Tổng tài sản bình quân / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "avg_total_assets": 5168186502845.0,
+     "avg_equity": 4291536903457.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_to_equity": {
+    "name": "debt_to_equity",
+    "name_vi": "Hệ số nợ trên vốn chủ sở hữu (D/E)",
+    "group": "solvency",
+    "value": 0.2042740442664782,
+    "unit": "ratio",
+    "period": "2022",
+    "formula": "Tổng nợ phải trả / Vốn chủ sở hữu",
+    "inputs": {
+     "total_liabilities": 876649599388.0,
+     "equity": 4291536903457.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Phụ thuộc ngành — ngân hàng D/E > 10 là bình thường"
+   },
+   "debt_to_assets": {
+    "name": "debt_to_assets",
+    "name_vi": "Hệ số nợ trên tổng tài sản",
+    "group": "solvency",
+    "value": 0.1696242190380357,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Tổng nợ phải trả / Tổng tài sản",
+    "inputs": {
+     "total_liabilities": 876649599388.0,
+     "total_assets": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_ratio": {
+    "name": "equity_ratio",
+    "name_vi": "Hệ số tự tài trợ",
+    "group": "solvency",
+    "value": 0.8303757809619643,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Vốn chủ sở hữu / Tổng tài sản",
+    "inputs": {
+     "equity": 4291536903457.0,
+     "total_assets": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "interest_coverage": {
+    "name": "interest_coverage",
+    "name_vi": "Khả năng thanh toán lãi vay (ICR)",
+    "group": "solvency",
+    "value": 88.55792874283271,
+    "unit": "times",
+    "period": "2022",
+    "formula": "EBIT / Chi phí lãi vay",
+    "inputs": {
+     "ebit": 1112172013902.0,
+     "interest_expense": 12558694966.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_service_coverage": {
+    "name": "debt_service_coverage",
+    "name_vi": "Khả năng trả nợ (DSCR)",
+    "group": "solvency",
+    "value": 8.565189607180818,
+    "unit": "times",
+    "period": "2022",
+    "formula": "CFO / (Chi phí lãi vay + Nợ gốc trả ròng trong kỳ)",
+    "inputs": {
+     "cfo": 901284606303.0,
+     "interest_expense": 12558694966.0,
+     "net_debt_repayment": 92667767919.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Nợ gốc tính ròng (trả - vay mới) để tránh sai lệch do quay vòng vốn ngắn hạn. Chỉ số quan trọng nhất cho phân tích tín dụng"
+   },
+   "net_debt_to_ebitda": {
+    "name": "net_debt_to_ebitda",
+    "name_vi": "Nợ ròng / EBITDA",
+    "group": "solvency",
+    "value": 0.0676394692645706,
+    "unit": "times",
+    "period": "2022",
+    "formula": "(Vay ngắn hạn + Vay dài hạn - Tiền) / EBITDA",
+    "inputs": {
+     "net_debt": 80705595283.0,
+     "ebitda": 1193173100861.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_turnover": {
+    "name": "asset_turnover",
+    "name_vi": "Vòng quay tổng tài sản",
+    "group": "efficiency",
+    "value": 0.904769207777802,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 4676016007827.0,
+     "avg_total_assets": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "inventory_turnover": {
+    "name": "inventory_turnover",
+    "name_vi": "Vòng quay hàng tồn kho",
+    "group": "efficiency",
+    "value": 1.9335269276721407,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Giá vốn hàng bán / Hàng tồn kho bình quân",
+    "inputs": {
+     "cogs": 2418521064699.0,
+     "avg_inventory": 1250833919138.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_inventory_outstanding": {
+    "name": "days_inventory_outstanding",
+    "name_vi": "Số ngày tồn kho (DIO)",
+    "group": "efficiency",
+    "value": 188.77420054316997,
+    "unit": "days",
+    "period": "2022",
+    "formula": "365 / Vòng quay hàng tồn kho",
+    "inputs": {
+     "inventory_turnover": 1.9335269276721407
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "receivables_turnover": {
+    "name": "receivables_turnover",
+    "name_vi": "Vòng quay khoản phải thu",
+    "group": "efficiency",
+    "value": 8.494073526974148,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Doanh thu thuần / Phải thu bình quân",
+    "inputs": {
+     "revenue": 4676016007827.0,
+     "avg_accounts_receivable": 550503358957.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_sales_outstanding": {
+    "name": "days_sales_outstanding",
+    "name_vi": "Số ngày thu tiền bình quân (DSO)",
+    "group": "efficiency",
+    "value": 42.97113732779569,
+    "unit": "days",
+    "period": "2022",
+    "formula": "365 / Vòng quay khoản phải thu",
+    "inputs": {
+     "receivables_turnover": 8.494073526974148
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "payables_turnover": {
+    "name": "payables_turnover",
+    "name_vi": "Vòng quay khoản phải trả",
+    "group": "efficiency",
+    "value": 6.6373742638502895,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Giá vốn hàng bán / Phải trả người bán bình quân",
+    "inputs": {
+     "cogs": 2418521064699.0,
+     "avg_accounts_payable": 364379191011.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_payable_outstanding": {
+    "name": "days_payable_outstanding",
+    "name_vi": "Số ngày trả tiền bình quân (DPO)",
+    "group": "efficiency",
+    "value": 54.99162552696951,
+    "unit": "days",
+    "period": "2022",
+    "formula": "365 / Vòng quay khoản phải trả",
+    "inputs": {
+     "payables_turnover": 6.6373742638502895
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_conversion_cycle": {
+    "name": "cash_conversion_cycle",
+    "name_vi": "Chu kỳ chuyển đổi tiền mặt (CCC)",
+    "group": "efficiency",
+    "value": 176.75371234399617,
+    "unit": "days",
+    "period": "2022",
+    "formula": "DIO + DSO - DPO",
+    "inputs": {
+     "dio": 188.77420054316997,
+     "dso": 42.97113732779569,
+     "dpo": 54.99162552696951
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": "CCC âm = thu tiền trước khi phải trả (rất tốt, VD bán lẻ)"
+   },
+   "revenue_growth": {
+    "name": "revenue_growth",
+    "name_vi": "Tăng trưởng doanh thu",
+    "group": "growth",
+    "value": null,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "(DT kỳ này - DT kỳ trước) / DT kỳ trước",
+    "inputs": {
+     "revenue_current": 4676016007827.0,
+     "revenue_previous": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_growth": {
+    "name": "net_profit_growth",
+    "name_vi": "Tăng trưởng lợi nhuận sau thuế",
+    "group": "growth",
+    "value": null,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "(LNST kỳ này - LNST kỳ trước) / |LNST kỳ trước|",
+    "inputs": {
+     "net_profit_current": 988454646072.0,
+     "net_profit_previous": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_growth": {
+    "name": "asset_growth",
+    "name_vi": "Tăng trưởng tổng tài sản",
+    "group": "growth",
+    "value": null,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "(TTS kỳ này - TTS kỳ trước) / TTS kỳ trước",
+    "inputs": {
+     "total_assets_current": 5168186502845.0,
+     "total_assets_previous": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_growth": {
+    "name": "equity_growth",
+    "name_vi": "Tăng trưởng vốn chủ sở hữu",
+    "group": "growth",
+    "value": null,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "(VCSH kỳ này - VCSH kỳ trước) / VCSH kỳ trước",
+    "inputs": {
+     "equity_current": 4291536903457.0,
+     "equity_previous": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cfo_to_net_income": {
+    "name": "cfo_to_net_income",
+    "name_vi": "Chất lượng lợi nhuận (CFO/LNST)",
+    "group": "cash_flow",
+    "value": 0.9118117962059228,
+    "unit": "times",
+    "period": "2022",
+    "formula": "CFO / Lợi nhuận sau thuế",
+    "inputs": {
+     "cfo": 901284606303.0,
+     "net_profit": 988454646072.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "< 0.5 nhiều năm liên tục là dấu hiệu đáng ngờ về chất lượng lợi nhuận"
+   },
+   "accruals_ratio": {
+    "name": "accruals_ratio",
+    "name_vi": "Tỷ lệ dồn tích (Accruals)",
+    "group": "cash_flow",
+    "value": 0.016866659072967735,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "(LNST - CFO) / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 988454646072.0,
+     "cfo": 901284606303.0,
+     "avg_total_assets": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "> 0.1 nhiều năm: lợi nhuận chủ yếu là ghi sổ, không phải tiền thật"
+   },
+   "free_cash_flow": {
+    "name": "free_cash_flow",
+    "name_vi": "Dòng tiền tự do (FCF)",
+    "group": "cash_flow",
+    "value": 667292973245.0,
+    "unit": "VND",
+    "period": "2022",
+    "formula": "CFO - |CAPEX|",
+    "inputs": {
+     "cfo": 901284606303.0,
+     "capex": 233991633058.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "fcf_margin": {
+    "name": "fcf_margin",
+    "name_vi": "Biên dòng tiền tự do",
+    "group": "cash_flow",
+    "value": 0.1427054509924783,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "FCF / Doanh thu thuần",
+    "inputs": {
+     "fcf": 667292973245.0,
+     "revenue": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "eps": {
+    "name": "eps",
+    "name_vi": "Lợi nhuận trên mỗi cổ phiếu (EPS)",
+    "group": "valuation",
+    "value": null,
+    "unit": "VND",
+    "period": "2022",
+    "formula": "LNST (cổ đông công ty mẹ nếu có) / Số cổ phiếu lưu hành",
+    "inputs": {
+     "net_profit": 988454646072.0,
+     "shares_outstanding": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pe_ratio": {
+    "name": "pe_ratio",
+    "name_vi": "Hệ số P/E",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Giá cổ phiếu / EPS",
+    "inputs": {
+     "price": null,
+     "eps": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pb_ratio": {
+    "name": "pb_ratio",
+    "name_vi": "Hệ số P/B",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2022",
+    "formula": "Giá cổ phiếu / Giá trị sổ sách mỗi cổ phiếu",
+    "inputs": {
+     "price": null,
+     "book_value_per_share": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ev_ebitda": {
+    "name": "ev_ebitda",
+    "name_vi": "EV/EBITDA",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2022",
+    "formula": "(Vốn hóa + Tổng vay - Tiền) / EBITDA",
+    "inputs": {
+     "enterprise_value": null,
+     "ebitda": 1193173100861.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dividend_yield": {
+    "name": "dividend_yield",
+    "name_vi": "Tỷ suất cổ tức",
+    "group": "valuation",
+    "value": null,
+    "unit": "percent",
+    "period": "2022",
+    "formula": "Cổ tức đã trả / Vốn hóa thị trường",
+    "inputs": {
+     "dividends_paid": 457611248500.0,
+     "market_cap": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   }
+  },
+  "2023": {
+   "current_ratio": {
+    "name": "current_ratio",
+    "name_vi": "Hệ số thanh toán hiện hành",
+    "group": "liquidity",
+    "value": 3.903488932617673,
+    "unit": "ratio",
+    "period": "2023",
+    "formula": "Tài sản ngắn hạn / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4642192911354.0,
+     "total_current_liabilities": 1189241981081.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "negative",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "quick_ratio": {
+    "name": "quick_ratio",
+    "name_vi": "Hệ số thanh toán nhanh",
+    "group": "liquidity",
+    "value": 2.6130565907825467,
+    "unit": "ratio",
+    "period": "2023",
+    "formula": "(Tài sản ngắn hạn - Hàng tồn kho) / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4642192911354.0,
+     "inventory": 1534636314655.0,
+     "total_current_liabilities": 1189241981081.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_ratio": {
+    "name": "cash_ratio",
+    "name_vi": "Hệ số thanh toán tức thời",
+    "group": "liquidity",
+    "value": 0.07915464460179401,
+    "unit": "ratio",
+    "period": "2023",
+    "formula": "Tiền và tương đương tiền / Nợ ngắn hạn",
+    "inputs": {
+     "cash_and_equivalents": 94134026358.0,
+     "total_current_liabilities": 1189241981081.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "critical",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_cash_ratio": {
+    "name": "operating_cash_ratio",
+    "name_vi": "Tỷ số dòng tiền HĐKD / Nợ ngắn hạn",
+    "group": "liquidity",
+    "value": 0.20195319252746913,
+    "unit": "ratio",
+    "period": "2023",
+    "formula": "CFO / Nợ ngắn hạn",
+    "inputs": {
+     "cfo": 240171214767.0,
+     "total_current_liabilities": 1189241981081.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Quan trọng hơn current ratio vì dựa trên dòng tiền thực"
+   },
+   "working_capital": {
+    "name": "working_capital",
+    "name_vi": "Vốn lưu động ròng",
+    "group": "liquidity",
+    "value": 3452950930273.0,
+    "unit": "VND",
+    "period": "2023",
+    "formula": "Tài sản ngắn hạn - Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4642192911354.0,
+     "total_current_liabilities": 1189241981081.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "gross_profit_margin": {
+    "name": "gross_profit_margin",
+    "name_vi": "Biên lợi nhuận gộp",
+    "group": "profitability",
+    "value": 0.4672702796703524,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Lợi nhuận gộp / Doanh thu thuần",
+    "inputs": {
+     "gross_profit": 2343545043335.0,
+     "revenue": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_profit_margin": {
+    "name": "operating_profit_margin",
+    "name_vi": "Biên lợi nhuận hoạt động",
+    "group": "profitability",
+    "value": 0.23512854146649081,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Lợi nhuận thuần từ HĐKD / Doanh thu thuần",
+    "inputs": {
+     "operating_profit": 1179262520803.0,
+     "revenue": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_margin": {
+    "name": "net_profit_margin",
+    "name_vi": "Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.20948751796507728,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 1050662658695.0,
+     "revenue": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ebitda_margin": {
+    "name": "ebitda_margin",
+    "name_vi": "Biên EBITDA",
+    "group": "profitability",
+    "value": 0.2546973589145957,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "EBITDA / Doanh thu thuần (EBITDA = EBT + lãi vay + khấu hao)",
+    "inputs": {
+     "ebitda": 1277407870785.0,
+     "revenue": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roa": {
+    "name": "roa",
+    "name_vi": "Tỷ suất sinh lời trên tổng tài sản (ROA)",
+    "group": "profitability",
+    "value": 0.18630982604407834,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Lợi nhuận sau thuế / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 1050662658695.0,
+     "avg_total_assets": 5639330361708.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roe": {
+    "name": "roe",
+    "name_vi": "Tỷ suất sinh lời trên vốn chủ sở hữu (ROE)",
+    "group": "profitability",
+    "value": 0.22979188021188174,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Lợi nhuận sau thuế / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "net_profit": 1050662658695.0,
+     "avg_equity": 4572235788863.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roce": {
+    "name": "roce",
+    "name_vi": "Tỷ suất sinh lời trên vốn sử dụng (ROCE)",
+    "group": "profitability",
+    "value": 0.2415459852935018,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "EBIT / (Tổng tài sản - Nợ ngắn hạn)",
+    "inputs": {
+     "ebit": 1188703890146.0,
+     "total_assets": 6110474220572.0,
+     "total_current_liabilities": 1189241981081.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_net_margin": {
+    "name": "dupont_net_margin",
+    "name_vi": "DuPont — Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.20948751796507728,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 1050662658695.0,
+     "revenue": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_asset_turnover": {
+    "name": "dupont_asset_turnover",
+    "name_vi": "DuPont — Vòng quay tài sản",
+    "group": "profitability",
+    "value": 0.8893600337330705,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 5015395040721.0,
+     "avg_total_assets": 5639330361708.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_leverage": {
+    "name": "dupont_leverage",
+    "name_vi": "DuPont — Đòn bẩy tài chính",
+    "group": "profitability",
+    "value": 1.2333857268350201,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Tổng tài sản bình quân / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "avg_total_assets": 5639330361708.5,
+     "avg_equity": 4572235788863.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_to_equity": {
+    "name": "debt_to_equity",
+    "name_vi": "Hệ số nợ trên vốn chủ sở hữu (D/E)",
+    "group": "solvency",
+    "value": 0.25912970825043397,
+    "unit": "ratio",
+    "period": "2023",
+    "formula": "Tổng nợ phải trả / Vốn chủ sở hữu",
+    "inputs": {
+     "total_liabilities": 1257539546302.0,
+     "equity": 4852934674270.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Phụ thuộc ngành — ngân hàng D/E > 10 là bình thường"
+   },
+   "debt_to_assets": {
+    "name": "debt_to_assets",
+    "name_vi": "Hệ số nợ trên tổng tài sản",
+    "group": "solvency",
+    "value": 0.20580064671057266,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Tổng nợ phải trả / Tổng tài sản",
+    "inputs": {
+     "total_liabilities": 1257539546302.0,
+     "total_assets": 6110474220572.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_ratio": {
+    "name": "equity_ratio",
+    "name_vi": "Hệ số tự tài trợ",
+    "group": "solvency",
+    "value": 0.7941993532894274,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Vốn chủ sở hữu / Tổng tài sản",
+    "inputs": {
+     "equity": 4852934674270.0,
+     "total_assets": 6110474220572.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "interest_coverage": {
+    "name": "interest_coverage",
+    "name_vi": "Khả năng thanh toán lãi vay (ICR)",
+    "group": "solvency",
+    "value": 40.25478543071424,
+    "unit": "times",
+    "period": "2023",
+    "formula": "EBIT / Chi phí lãi vay",
+    "inputs": {
+     "ebit": 1188703890146.0,
+     "interest_expense": 29529505062.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_service_coverage": {
+    "name": "debt_service_coverage",
+    "name_vi": "Khả năng trả nợ (DSCR)",
+    "group": "solvency",
+    "value": 8.133262452680386,
+    "unit": "times",
+    "period": "2023",
+    "formula": "CFO / (Chi phí lãi vay + Nợ gốc trả ròng trong kỳ)",
+    "inputs": {
+     "cfo": 240171214767.0,
+     "interest_expense": 29529505062.0,
+     "net_debt_repayment": 0.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Nợ gốc tính ròng (trả - vay mới) để tránh sai lệch do quay vòng vốn ngắn hạn. Chỉ số quan trọng nhất cho phân tích tín dụng"
+   },
+   "net_debt_to_ebitda": {
+    "name": "net_debt_to_ebitda",
+    "name_vi": "Nợ ròng / EBITDA",
+    "group": "solvency",
+    "value": 0.37421917629819984,
+    "unit": "times",
+    "period": "2023",
+    "formula": "(Vay ngắn hạn + Vay dài hạn - Tiền) / EBITDA",
+    "inputs": {
+     "net_debt": 478030521202.0,
+     "ebitda": 1277407870785.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_turnover": {
+    "name": "asset_turnover",
+    "name_vi": "Vòng quay tổng tài sản",
+    "group": "efficiency",
+    "value": 0.8893600337330705,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 5015395040721.0,
+     "avg_total_assets": 5639330361708.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "inventory_turnover": {
+    "name": "inventory_turnover",
+    "name_vi": "Vòng quay hàng tồn kho",
+    "group": "efficiency",
+    "value": 1.9184193497897968,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Giá vốn hàng bán / Hàng tồn kho bình quân",
+    "inputs": {
+     "cogs": 2671849997386.0,
+     "avg_inventory": 1392735116896.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_inventory_outstanding": {
+    "name": "days_inventory_outstanding",
+    "name_vi": "Số ngày tồn kho (DIO)",
+    "group": "efficiency",
+    "value": 190.26079988194104,
+    "unit": "days",
+    "period": "2023",
+    "formula": "365 / Vòng quay hàng tồn kho",
+    "inputs": {
+     "inventory_turnover": 1.9184193497897968
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "receivables_turnover": {
+    "name": "receivables_turnover",
+    "name_vi": "Vòng quay khoản phải thu",
+    "group": "efficiency",
+    "value": 7.889831462433526,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Doanh thu thuần / Phải thu bình quân",
+    "inputs": {
+     "revenue": 5015395040721.0,
+     "avg_accounts_receivable": 635678349354.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_sales_outstanding": {
+    "name": "days_sales_outstanding",
+    "name_vi": "Số ngày thu tiền bình quân (DSO)",
+    "group": "efficiency",
+    "value": 46.262078187335575,
+    "unit": "days",
+    "period": "2023",
+    "formula": "365 / Vòng quay khoản phải thu",
+    "inputs": {
+     "receivables_turnover": 7.889831462433526
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "payables_turnover": {
+    "name": "payables_turnover",
+    "name_vi": "Vòng quay khoản phải trả",
+    "group": "efficiency",
+    "value": 9.176007209605862,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Giá vốn hàng bán / Phải trả người bán bình quân",
+    "inputs": {
+     "cogs": 2671849997386.0,
+     "avg_accounts_payable": 291177844170.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_payable_outstanding": {
+    "name": "days_payable_outstanding",
+    "name_vi": "Số ngày trả tiền bình quân (DPO)",
+    "group": "efficiency",
+    "value": 39.77764965331559,
+    "unit": "days",
+    "period": "2023",
+    "formula": "365 / Vòng quay khoản phải trả",
+    "inputs": {
+     "payables_turnover": 9.176007209605862
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_conversion_cycle": {
+    "name": "cash_conversion_cycle",
+    "name_vi": "Chu kỳ chuyển đổi tiền mặt (CCC)",
+    "group": "efficiency",
+    "value": 196.745228415961,
+    "unit": "days",
+    "period": "2023",
+    "formula": "DIO + DSO - DPO",
+    "inputs": {
+     "dio": 190.26079988194104,
+     "dso": 46.262078187335575,
+     "dpo": 39.77764965331559
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": "CCC âm = thu tiền trước khi phải trả (rất tốt, VD bán lẻ)"
+   },
+   "revenue_growth": {
+    "name": "revenue_growth",
+    "name_vi": "Tăng trưởng doanh thu",
+    "group": "growth",
+    "value": 0.0725786721700539,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "(DT kỳ này - DT kỳ trước) / DT kỳ trước",
+    "inputs": {
+     "revenue_current": 5015395040721.0,
+     "revenue_previous": 4676016007827.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_growth": {
+    "name": "net_profit_growth",
+    "name_vi": "Tăng trưởng lợi nhuận sau thuế",
+    "group": "growth",
+    "value": 0.0629346150278186,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "(LNST kỳ này - LNST kỳ trước) / |LNST kỳ trước|",
+    "inputs": {
+     "net_profit_current": 1050662658695.0,
+     "net_profit_previous": 988454646072.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_growth": {
+    "name": "asset_growth",
+    "name_vi": "Tăng trưởng tổng tài sản",
+    "group": "growth",
+    "value": 0.18232463499687684,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "(TTS kỳ này - TTS kỳ trước) / TTS kỳ trước",
+    "inputs": {
+     "total_assets_current": 6110474220572.0,
+     "total_assets_previous": 5168186502845.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_growth": {
+    "name": "equity_growth",
+    "name_vi": "Tăng trưởng vốn chủ sở hữu",
+    "group": "growth",
+    "value": 0.13081508639964676,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "(VCSH kỳ này - VCSH kỳ trước) / VCSH kỳ trước",
+    "inputs": {
+     "equity_current": 4852934674270.0,
+     "equity_previous": 4291536903457.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cfo_to_net_income": {
+    "name": "cfo_to_net_income",
+    "name_vi": "Chất lượng lợi nhuận (CFO/LNST)",
+    "group": "cash_flow",
+    "value": 0.22859022615813743,
+    "unit": "times",
+    "period": "2023",
+    "formula": "CFO / Lợi nhuận sau thuế",
+    "inputs": {
+     "cfo": 240171214767.0,
+     "net_profit": 1050662658695.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "critical",
+    "confidence": 1.0,
+    "note": "< 0.5 nhiều năm liên tục là dấu hiệu đáng ngờ về chất lượng lợi nhuận"
+   },
+   "accruals_ratio": {
+    "name": "accruals_ratio",
+    "name_vi": "Tỷ lệ dồn tích (Accruals)",
+    "group": "cash_flow",
+    "value": 0.14372122077317923,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "(LNST - CFO) / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 1050662658695.0,
+     "cfo": 240171214767.0,
+     "avg_total_assets": 5639330361708.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "negative",
+    "confidence": 1.0,
+    "note": "> 0.1 nhiều năm: lợi nhuận chủ yếu là ghi sổ, không phải tiền thật"
+   },
+   "free_cash_flow": {
+    "name": "free_cash_flow",
+    "name_vi": "Dòng tiền tự do (FCF)",
+    "group": "cash_flow",
+    "value": -246171319163.0,
+    "unit": "VND",
+    "period": "2023",
+    "formula": "CFO - |CAPEX|",
+    "inputs": {
+     "cfo": 240171214767.0,
+     "capex": 486342533930.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "critical",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "fcf_margin": {
+    "name": "fcf_margin",
+    "name_vi": "Biên dòng tiền tự do",
+    "group": "cash_flow",
+    "value": -0.04908313645570999,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "FCF / Doanh thu thuần",
+    "inputs": {
+     "fcf": -246171319163.0,
+     "revenue": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "eps": {
+    "name": "eps",
+    "name_vi": "Lợi nhuận trên mỗi cổ phiếu (EPS)",
+    "group": "valuation",
+    "value": null,
+    "unit": "VND",
+    "period": "2023",
+    "formula": "LNST (cổ đông công ty mẹ nếu có) / Số cổ phiếu lưu hành",
+    "inputs": {
+     "net_profit": 1050662658695.0,
+     "shares_outstanding": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pe_ratio": {
+    "name": "pe_ratio",
+    "name_vi": "Hệ số P/E",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Giá cổ phiếu / EPS",
+    "inputs": {
+     "price": null,
+     "eps": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pb_ratio": {
+    "name": "pb_ratio",
+    "name_vi": "Hệ số P/B",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2023",
+    "formula": "Giá cổ phiếu / Giá trị sổ sách mỗi cổ phiếu",
+    "inputs": {
+     "price": null,
+     "book_value_per_share": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ev_ebitda": {
+    "name": "ev_ebitda",
+    "name_vi": "EV/EBITDA",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2023",
+    "formula": "(Vốn hóa + Tổng vay - Tiền) / EBITDA",
+    "inputs": {
+     "enterprise_value": null,
+     "ebitda": 1277407870785.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dividend_yield": {
+    "name": "dividend_yield",
+    "name_vi": "Tỷ suất cổ tức",
+    "group": "valuation",
+    "value": null,
+    "unit": "percent",
+    "period": "2023",
+    "formula": "Cổ tức đã trả / Vốn hóa thị trường",
+    "inputs": {
+     "dividends_paid": 457611248500.0,
+     "market_cap": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   }
+  },
+  "2024": {
+   "current_ratio": {
+    "name": "current_ratio",
+    "name_vi": "Hệ số thanh toán hiện hành",
+    "group": "liquidity",
+    "value": 2.5716486369772205,
+    "unit": "ratio",
+    "period": "2024",
+    "formula": "Tài sản ngắn hạn / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4604003766930.0,
+     "total_current_liabilities": 1790292694239.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "quick_ratio": {
+    "name": "quick_ratio",
+    "name_vi": "Hệ số thanh toán nhanh",
+    "group": "liquidity",
+    "value": 1.9486056733437596,
+    "unit": "ratio",
+    "period": "2024",
+    "formula": "(Tài sản ngắn hạn - Hàng tồn kho) / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4604003766930.0,
+     "inventory": 1115429265990.0,
+     "total_current_liabilities": 1790292694239.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_ratio": {
+    "name": "cash_ratio",
+    "name_vi": "Hệ số thanh toán tức thời",
+    "group": "liquidity",
+    "value": 0.035110207294187096,
+    "unit": "ratio",
+    "period": "2024",
+    "formula": "Tiền và tương đương tiền / Nợ ngắn hạn",
+    "inputs": {
+     "cash_and_equivalents": 62857547612.0,
+     "total_current_liabilities": 1790292694239.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "critical",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_cash_ratio": {
+    "name": "operating_cash_ratio",
+    "name_vi": "Tỷ số dòng tiền HĐKD / Nợ ngắn hạn",
+    "group": "liquidity",
+    "value": 0.7359597732638156,
+    "unit": "ratio",
+    "period": "2024",
+    "formula": "CFO / Nợ ngắn hạn",
+    "inputs": {
+     "cfo": 1317583405328.0,
+     "total_current_liabilities": 1790292694239.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Quan trọng hơn current ratio vì dựa trên dòng tiền thực"
+   },
+   "working_capital": {
+    "name": "working_capital",
+    "name_vi": "Vốn lưu động ròng",
+    "group": "liquidity",
+    "value": 2813711072691.0,
+    "unit": "VND",
+    "period": "2024",
+    "formula": "Tài sản ngắn hạn - Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 4604003766930.0,
+     "total_current_liabilities": 1790292694239.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "gross_profit_margin": {
+    "name": "gross_profit_margin",
+    "name_vi": "Biên lợi nhuận gộp",
+    "group": "profitability",
+    "value": 0.437630307327075,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Lợi nhuận gộp / Doanh thu thuần",
+    "inputs": {
+     "gross_profit": 2137766133150.0,
+     "revenue": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_profit_margin": {
+    "name": "operating_profit_margin",
+    "name_vi": "Biên lợi nhuận hoạt động",
+    "group": "profitability",
+    "value": 0.20034450057881217,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Lợi nhuận thuần từ HĐKD / Doanh thu thuần",
+    "inputs": {
+     "operating_profit": 978656370753.0,
+     "revenue": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_margin": {
+    "name": "net_profit_margin",
+    "name_vi": "Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.15885496906085275,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 775985500216.0,
+     "revenue": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ebitda_margin": {
+    "name": "ebitda_margin",
+    "name_vi": "Biên EBITDA",
+    "group": "profitability",
+    "value": 0.22497857541348312,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "EBITDA / Doanh thu thuần (EBITDA = EBT + lãi vay + khấu hao)",
+    "inputs": {
+     "ebitda": 1098990566126.0,
+     "revenue": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roa": {
+    "name": "roa",
+    "name_vi": "Tỷ suất sinh lời trên tổng tài sản (ROA)",
+    "group": "profitability",
+    "value": 0.128583871233002,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Lợi nhuận sau thuế / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 775985500216.0,
+     "avg_total_assets": 6034858748418.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roe": {
+    "name": "roe",
+    "name_vi": "Tỷ suất sinh lời trên vốn chủ sở hữu (ROE)",
+    "group": "profitability",
+    "value": 0.17344935284268878,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Lợi nhuận sau thuế / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "net_profit": 775985500216.0,
+     "avg_equity": 4473844886119.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roce": {
+    "name": "roce",
+    "name_vi": "Tỷ suất sinh lời trên vốn sử dụng (ROCE)",
+    "group": "profitability",
+    "value": 0.22290863813799086,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "EBIT / (Tổng tài sản - Nợ ngắn hạn)",
+    "inputs": {
+     "ebit": 929295096704.0,
+     "total_assets": 5959243276265.0,
+     "total_current_liabilities": 1790292694239.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_net_margin": {
+    "name": "dupont_net_margin",
+    "name_vi": "DuPont — Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.15885496906085275,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 775985500216.0,
+     "revenue": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_asset_turnover": {
+    "name": "dupont_asset_turnover",
+    "name_vi": "DuPont — Vòng quay tài sản",
+    "group": "profitability",
+    "value": 0.8094419204711515,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 4884867655092.0,
+     "avg_total_assets": 6034858748418.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_leverage": {
+    "name": "dupont_leverage",
+    "name_vi": "DuPont — Đòn bẩy tài chính",
+    "group": "profitability",
+    "value": 1.348919978683701,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Tổng tài sản bình quân / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "avg_total_assets": 6034858748418.5,
+     "avg_equity": 4473844886119.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_to_equity": {
+    "name": "debt_to_equity",
+    "name_vi": "Hệ số nợ trên vốn chủ sở hữu (D/E)",
+    "group": "solvency",
+    "value": 0.45533569986170525,
+    "unit": "ratio",
+    "period": "2024",
+    "formula": "Tổng nợ phải trả / Vốn chủ sở hữu",
+    "inputs": {
+     "total_liabilities": 1864488178296.0,
+     "equity": 4094755097969.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Phụ thuộc ngành — ngân hàng D/E > 10 là bình thường"
+   },
+   "debt_to_assets": {
+    "name": "debt_to_assets",
+    "name_vi": "Hệ số nợ trên tổng tài sản",
+    "group": "solvency",
+    "value": 0.31287331156995185,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Tổng nợ phải trả / Tổng tài sản",
+    "inputs": {
+     "total_liabilities": 1864488178296.0,
+     "total_assets": 5959243276265.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_ratio": {
+    "name": "equity_ratio",
+    "name_vi": "Hệ số tự tài trợ",
+    "group": "solvency",
+    "value": 0.6871266884300481,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Vốn chủ sở hữu / Tổng tài sản",
+    "inputs": {
+     "equity": 4094755097969.0,
+     "total_assets": 5959243276265.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "interest_coverage": {
+    "name": "interest_coverage",
+    "name_vi": "Khả năng thanh toán lãi vay (ICR)",
+    "group": "solvency",
+    "value": 37.455673091184885,
+    "unit": "times",
+    "period": "2024",
+    "formula": "EBIT / Chi phí lãi vay",
+    "inputs": {
+     "ebit": 929295096704.0,
+     "interest_expense": 24810529888.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_service_coverage": {
+    "name": "debt_service_coverage",
+    "name_vi": "Khả năng trả nợ (DSCR)",
+    "group": "solvency",
+    "value": 53.10581480024212,
+    "unit": "times",
+    "period": "2024",
+    "formula": "CFO / (Chi phí lãi vay + Nợ gốc trả ròng trong kỳ)",
+    "inputs": {
+     "cfo": 1317583405328.0,
+     "interest_expense": 24810529888.0,
+     "net_debt_repayment": 0.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Nợ gốc tính ròng (trả - vay mới) để tránh sai lệch do quay vòng vốn ngắn hạn. Chỉ số quan trọng nhất cho phân tích tín dụng"
+   },
+   "net_debt_to_ebitda": {
+    "name": "net_debt_to_ebitda",
+    "name_vi": "Nợ ròng / EBITDA",
+    "group": "solvency",
+    "value": 0.5341778054304914,
+    "unit": "times",
+    "period": "2024",
+    "formula": "(Vay ngắn hạn + Vay dài hạn - Tiền) / EBITDA",
+    "inputs": {
+     "net_debt": 587056368802.0,
+     "ebitda": 1098990566126.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_turnover": {
+    "name": "asset_turnover",
+    "name_vi": "Vòng quay tổng tài sản",
+    "group": "efficiency",
+    "value": 0.8094419204711515,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 4884867655092.0,
+     "avg_total_assets": 6034858748418.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "inventory_turnover": {
+    "name": "inventory_turnover",
+    "name_vi": "Vòng quay hàng tồn kho",
+    "group": "efficiency",
+    "value": 2.0732328603531256,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Giá vốn hàng bán / Hàng tồn kho bình quân",
+    "inputs": {
+     "cogs": 2747101521942.0,
+     "avg_inventory": 1325032790322.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_inventory_outstanding": {
+    "name": "days_inventory_outstanding",
+    "name_vi": "Số ngày tồn kho (DIO)",
+    "group": "efficiency",
+    "value": 176.0535475681352,
+    "unit": "days",
+    "period": "2024",
+    "formula": "365 / Vòng quay hàng tồn kho",
+    "inputs": {
+     "inventory_turnover": 2.0732328603531256
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "receivables_turnover": {
+    "name": "receivables_turnover",
+    "name_vi": "Vòng quay khoản phải thu",
+    "group": "efficiency",
+    "value": 7.091907213852699,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Doanh thu thuần / Phải thu bình quân",
+    "inputs": {
+     "revenue": 4884867655092.0,
+     "avg_accounts_receivable": 688794637012.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_sales_outstanding": {
+    "name": "days_sales_outstanding",
+    "name_vi": "Số ngày thu tiền bình quân (DSO)",
+    "group": "efficiency",
+    "value": 51.4671144155752,
+    "unit": "days",
+    "period": "2024",
+    "formula": "365 / Vòng quay khoản phải thu",
+    "inputs": {
+     "receivables_turnover": 7.091907213852699
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "payables_turnover": {
+    "name": "payables_turnover",
+    "name_vi": "Vòng quay khoản phải trả",
+    "group": "efficiency",
+    "value": 14.260513991630658,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Giá vốn hàng bán / Phải trả người bán bình quân",
+    "inputs": {
+     "cogs": 2747101521942.0,
+     "avg_accounts_payable": 192636922032.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_payable_outstanding": {
+    "name": "days_payable_outstanding",
+    "name_vi": "Số ngày trả tiền bình quân (DPO)",
+    "group": "efficiency",
+    "value": 25.595150372154507,
+    "unit": "days",
+    "period": "2024",
+    "formula": "365 / Vòng quay khoản phải trả",
+    "inputs": {
+     "payables_turnover": 14.260513991630658
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_conversion_cycle": {
+    "name": "cash_conversion_cycle",
+    "name_vi": "Chu kỳ chuyển đổi tiền mặt (CCC)",
+    "group": "efficiency",
+    "value": 201.9255116115559,
+    "unit": "days",
+    "period": "2024",
+    "formula": "DIO + DSO - DPO",
+    "inputs": {
+     "dio": 176.0535475681352,
+     "dso": 51.4671144155752,
+     "dpo": 25.595150372154507
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": "CCC âm = thu tiền trước khi phải trả (rất tốt, VD bán lẻ)"
+   },
+   "revenue_growth": {
+    "name": "revenue_growth",
+    "name_vi": "Tăng trưởng doanh thu",
+    "group": "growth",
+    "value": -0.026025344876968202,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "(DT kỳ này - DT kỳ trước) / DT kỳ trước",
+    "inputs": {
+     "revenue_current": 4884867655092.0,
+     "revenue_previous": 5015395040721.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_growth": {
+    "name": "net_profit_growth",
+    "name_vi": "Tăng trưởng lợi nhuận sau thuế",
+    "group": "growth",
+    "value": -0.2614323029431437,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "(LNST kỳ này - LNST kỳ trước) / |LNST kỳ trước|",
+    "inputs": {
+     "net_profit_current": 775985500216.0,
+     "net_profit_previous": 1050662658695.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_growth": {
+    "name": "asset_growth",
+    "name_vi": "Tăng trưởng tổng tài sản",
+    "group": "growth",
+    "value": -0.0247494611462158,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "(TTS kỳ này - TTS kỳ trước) / TTS kỳ trước",
+    "inputs": {
+     "total_assets_current": 5959243276265.0,
+     "total_assets_previous": 6110474220572.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_growth": {
+    "name": "equity_growth",
+    "name_vi": "Tăng trưởng vốn chủ sở hữu",
+    "group": "growth",
+    "value": -0.15623115232125986,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "(VCSH kỳ này - VCSH kỳ trước) / VCSH kỳ trước",
+    "inputs": {
+     "equity_current": 4094755097969.0,
+     "equity_previous": 4852934674270.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cfo_to_net_income": {
+    "name": "cfo_to_net_income",
+    "name_vi": "Chất lượng lợi nhuận (CFO/LNST)",
+    "group": "cash_flow",
+    "value": 1.6979484861008913,
+    "unit": "times",
+    "period": "2024",
+    "formula": "CFO / Lợi nhuận sau thuế",
+    "inputs": {
+     "cfo": 1317583405328.0,
+     "net_profit": 775985500216.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "< 0.5 nhiều năm liên tục là dấu hiệu đáng ngờ về chất lượng lợi nhuận"
+   },
+   "accruals_ratio": {
+    "name": "accruals_ratio",
+    "name_vi": "Tỷ lệ dồn tích (Accruals)",
+    "group": "cash_flow",
+    "value": -0.08974491826406568,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "(LNST - CFO) / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 775985500216.0,
+     "cfo": 1317583405328.0,
+     "avg_total_assets": 6034858748418.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "> 0.1 nhiều năm: lợi nhuận chủ yếu là ghi sổ, không phải tiền thật"
+   },
+   "free_cash_flow": {
+    "name": "free_cash_flow",
+    "name_vi": "Dòng tiền tự do (FCF)",
+    "group": "cash_flow",
+    "value": 1228878690826.0,
+    "unit": "VND",
+    "period": "2024",
+    "formula": "CFO - |CAPEX|",
+    "inputs": {
+     "cfo": 1317583405328.0,
+     "capex": 88704714502.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "fcf_margin": {
+    "name": "fcf_margin",
+    "name_vi": "Biên dòng tiền tự do",
+    "group": "cash_flow",
+    "value": 0.25156847177732916,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "FCF / Doanh thu thuần",
+    "inputs": {
+     "fcf": 1228878690826.0,
+     "revenue": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "eps": {
+    "name": "eps",
+    "name_vi": "Lợi nhuận trên mỗi cổ phiếu (EPS)",
+    "group": "valuation",
+    "value": null,
+    "unit": "VND",
+    "period": "2024",
+    "formula": "LNST (cổ đông công ty mẹ nếu có) / Số cổ phiếu lưu hành",
+    "inputs": {
+     "net_profit": 775985500216.0,
+     "shares_outstanding": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pe_ratio": {
+    "name": "pe_ratio",
+    "name_vi": "Hệ số P/E",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Giá cổ phiếu / EPS",
+    "inputs": {
+     "price": null,
+     "eps": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pb_ratio": {
+    "name": "pb_ratio",
+    "name_vi": "Hệ số P/B",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2024",
+    "formula": "Giá cổ phiếu / Giá trị sổ sách mỗi cổ phiếu",
+    "inputs": {
+     "price": null,
+     "book_value_per_share": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ev_ebitda": {
+    "name": "ev_ebitda",
+    "name_vi": "EV/EBITDA",
+    "group": "valuation",
+    "value": null,
+    "unit": "times",
+    "period": "2024",
+    "formula": "(Vốn hóa + Tổng vay - Tiền) / EBITDA",
+    "inputs": {
+     "enterprise_value": null,
+     "ebitda": 1098990566126.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dividend_yield": {
+    "name": "dividend_yield",
+    "name_vi": "Tỷ suất cổ tức",
+    "group": "valuation",
+    "value": null,
+    "unit": "percent",
+    "period": "2024",
+    "formula": "Cổ tức đã trả / Vốn hóa thị trường",
+    "inputs": {
+     "dividends_paid": 980595532500.0,
+     "market_cap": null
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "unknown",
+    "confidence": 1.0,
+    "note": ""
+   }
+  },
+  "2025": {
+   "current_ratio": {
+    "name": "current_ratio",
+    "name_vi": "Hệ số thanh toán hiện hành",
+    "group": "liquidity",
+    "value": 4.025849952518184,
+    "unit": "ratio",
+    "period": "2025",
+    "formula": "Tài sản ngắn hạn / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 3888768378369.0,
+     "total_current_liabilities": 965949656404.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "negative",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "quick_ratio": {
+    "name": "quick_ratio",
+    "name_vi": "Hệ số thanh toán nhanh",
+    "group": "liquidity",
+    "value": 2.965112930253059,
+    "unit": "ratio",
+    "period": "2025",
+    "formula": "(Tài sản ngắn hạn - Hàng tồn kho) / Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 3888768378369.0,
+     "inventory": 1024618562192.0,
+     "total_current_liabilities": 965949656404.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_ratio": {
+    "name": "cash_ratio",
+    "name_vi": "Hệ số thanh toán tức thời",
+    "group": "liquidity",
+    "value": 0.13447457032033175,
+    "unit": "ratio",
+    "period": "2025",
+    "formula": "Tiền và tương đương tiền / Nợ ngắn hạn",
+    "inputs": {
+     "cash_and_equivalents": 129895664996.0,
+     "total_current_liabilities": 965949656404.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "negative",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_cash_ratio": {
+    "name": "operating_cash_ratio",
+    "name_vi": "Tỷ số dòng tiền HĐKD / Nợ ngắn hạn",
+    "group": "liquidity",
+    "value": 1.2557255932991263,
+    "unit": "ratio",
+    "period": "2025",
+    "formula": "CFO / Nợ ngắn hạn",
+    "inputs": {
+     "cfo": 1212967705385.0,
+     "total_current_liabilities": 965949656404.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Quan trọng hơn current ratio vì dựa trên dòng tiền thực"
+   },
+   "working_capital": {
+    "name": "working_capital",
+    "name_vi": "Vốn lưu động ròng",
+    "group": "liquidity",
+    "value": 2922818721965.0,
+    "unit": "VND",
+    "period": "2025",
+    "formula": "Tài sản ngắn hạn - Nợ ngắn hạn",
+    "inputs": {
+     "total_current_assets": 3888768378369.0,
+     "total_current_liabilities": 965949656404.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "gross_profit_margin": {
+    "name": "gross_profit_margin",
+    "name_vi": "Biên lợi nhuận gộp",
+    "group": "profitability",
+    "value": 0.4758660551571902,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Lợi nhuận gộp / Doanh thu thuần",
+    "inputs": {
+     "gross_profit": 2506368755119.0,
+     "revenue": 5266962684050.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "operating_profit_margin": {
+    "name": "operating_profit_margin",
+    "name_vi": "Biên lợi nhuận hoạt động",
+    "group": "profitability",
+    "value": 0.1906818213288989,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Lợi nhuận thuần từ HĐKD / Doanh thu thuần",
+    "inputs": {
+     "operating_profit": 1004314037466.0,
+     "revenue": 5266962684050.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_margin": {
+    "name": "net_profit_margin",
+    "name_vi": "Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.16183029170933622,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 852354107582.0,
+     "revenue": 5266962684050.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ebitda_margin": {
+    "name": "ebitda_margin",
+    "name_vi": "Biên EBITDA",
+    "group": "profitability",
+    "value": 0.21478080961931892,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "EBITDA / Doanh thu thuần (EBITDA = EBT + lãi vay + khấu hao)",
+    "inputs": {
+     "ebitda": 1131242509515.0,
+     "revenue": 5266962684050.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roa": {
+    "name": "roa",
+    "name_vi": "Tỷ suất sinh lời trên tổng tài sản (ROA)",
+    "group": "profitability",
+    "value": 0.1531203709354128,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Lợi nhuận sau thuế / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 852354107582.0,
+     "avg_total_assets": 5566562452631.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roe": {
+    "name": "roe",
+    "name_vi": "Tỷ suất sinh lời trên vốn chủ sở hữu (ROE)",
+    "group": "profitability",
+    "value": 0.207082606509669,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Lợi nhuận sau thuế / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "net_profit": 852354107582.0,
+     "avg_equity": 4116010136960.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "roce": {
+    "name": "roce",
+    "name_vi": "Tỷ suất sinh lời trên vốn sử dụng (ROCE)",
+    "group": "profitability",
+    "value": 0.2405539232606091,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "EBIT / (Tổng tài sản - Nợ ngắn hạn)",
+    "inputs": {
+     "ebit": 1012234544821.0,
+     "total_assets": 5173881628997.0,
+     "total_current_liabilities": 965949656404.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_net_margin": {
+    "name": "dupont_net_margin",
+    "name_vi": "DuPont — Biên lợi nhuận ròng",
+    "group": "profitability",
+    "value": 0.16183029170933622,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Lợi nhuận sau thuế / Doanh thu thuần",
+    "inputs": {
+     "net_profit": 852354107582.0,
+     "revenue": 5266962684050.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_asset_turnover": {
+    "name": "dupont_asset_turnover",
+    "name_vi": "DuPont — Vòng quay tài sản",
+    "group": "profitability",
+    "value": 0.9461786746972728,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 5266962684050.0,
+     "avg_total_assets": 5566562452631.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dupont_leverage": {
+    "name": "dupont_leverage",
+    "name_vi": "DuPont — Đòn bẩy tài chính",
+    "group": "profitability",
+    "value": 1.3524170901925114,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Tổng tài sản bình quân / Vốn chủ sở hữu bình quân",
+    "inputs": {
+     "avg_total_assets": 5566562452631.0,
+     "avg_equity": 4116010136960.5
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_to_equity": {
+    "name": "debt_to_equity",
+    "name_vi": "Hệ số nợ trên vốn chủ sở hữu (D/E)",
+    "group": "solvency",
+    "value": 0.2505559612350617,
+    "unit": "ratio",
+    "period": "2025",
+    "formula": "Tổng nợ phải trả / Vốn chủ sở hữu",
+    "inputs": {
+     "total_liabilities": 1036616453045.0,
+     "equity": 4137265175952.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Phụ thuộc ngành — ngân hàng D/E > 10 là bình thường"
+   },
+   "debt_to_assets": {
+    "name": "debt_to_assets",
+    "name_vi": "Hệ số nợ trên tổng tài sản",
+    "group": "solvency",
+    "value": 0.20035565700523317,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Tổng nợ phải trả / Tổng tài sản",
+    "inputs": {
+     "total_liabilities": 1036616453045.0,
+     "total_assets": 5173881628997.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_ratio": {
+    "name": "equity_ratio",
+    "name_vi": "Hệ số tự tài trợ",
+    "group": "solvency",
+    "value": 0.7996443429947668,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Vốn chủ sở hữu / Tổng tài sản",
+    "inputs": {
+     "equity": 4137265175952.0,
+     "total_assets": 5173881628997.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "interest_coverage": {
+    "name": "interest_coverage",
+    "name_vi": "Khả năng thanh toán lãi vay (ICR)",
+    "group": "solvency",
+    "value": 39.48599889878376,
+    "unit": "times",
+    "period": "2025",
+    "formula": "EBIT / Chi phí lãi vay",
+    "inputs": {
+     "ebit": 1012234544821.0,
+     "interest_expense": 25635277644.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "debt_service_coverage": {
+    "name": "debt_service_coverage",
+    "name_vi": "Khả năng trả nợ (DSCR)",
+    "group": "solvency",
+    "value": 1.7955283139318783,
+    "unit": "times",
+    "period": "2025",
+    "formula": "CFO / (Chi phí lãi vay + Nợ gốc trả ròng trong kỳ)",
+    "inputs": {
+     "cfo": 1212967705385.0,
+     "interest_expense": 25635277644.0,
+     "net_debt_repayment": 649913916414.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "Nợ gốc tính ròng (trả - vay mới) để tránh sai lệch do quay vòng vốn ngắn hạn. Chỉ số quan trọng nhất cho phân tích tín dụng"
+   },
+   "net_debt_to_ebitda": {
+    "name": "net_debt_to_ebitda",
+    "name_vi": "Nợ ròng / EBITDA",
+    "group": "solvency",
+    "value": -0.11482565754330647,
+    "unit": "times",
+    "period": "2025",
+    "formula": "(Vay ngắn hạn + Vay dài hạn - Tiền) / EBITDA",
+    "inputs": {
+     "net_debt": -129895664996.0,
+     "ebitda": 1131242509515.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_turnover": {
+    "name": "asset_turnover",
+    "name_vi": "Vòng quay tổng tài sản",
+    "group": "efficiency",
+    "value": 0.9461786746972728,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Doanh thu thuần / Tổng tài sản bình quân",
+    "inputs": {
+     "revenue": 5266962684050.0,
+     "avg_total_assets": 5566562452631.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "inventory_turnover": {
+    "name": "inventory_turnover",
+    "name_vi": "Vòng quay hàng tồn kho",
+    "group": "efficiency",
+    "value": 2.5799366655054268,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Giá vốn hàng bán / Hàng tồn kho bình quân",
+    "inputs": {
+     "cogs": 2760593928931.0,
+     "avg_inventory": 1070023914091.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_inventory_outstanding": {
+    "name": "days_inventory_outstanding",
+    "name_vi": "Số ngày tồn kho (DIO)",
+    "group": "efficiency",
+    "value": 141.47634121417244,
+    "unit": "days",
+    "period": "2025",
+    "formula": "365 / Vòng quay hàng tồn kho",
+    "inputs": {
+     "inventory_turnover": 2.5799366655054268
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "receivables_turnover": {
+    "name": "receivables_turnover",
+    "name_vi": "Vòng quay khoản phải thu",
+    "group": "efficiency",
+    "value": 7.855351783307057,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Doanh thu thuần / Phải thu bình quân",
+    "inputs": {
+     "revenue": 5266962684050.0,
+     "avg_accounts_receivable": 670493547500.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_sales_outstanding": {
+    "name": "days_sales_outstanding",
+    "name_vi": "Số ngày thu tiền bình quân (DSO)",
+    "group": "efficiency",
+    "value": 46.465137408058524,
+    "unit": "days",
+    "period": "2025",
+    "formula": "365 / Vòng quay khoản phải thu",
+    "inputs": {
+     "receivables_turnover": 7.855351783307057
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "payables_turnover": {
+    "name": "payables_turnover",
+    "name_vi": "Vòng quay khoản phải trả",
+    "group": "efficiency",
+    "value": 9.878173645108541,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Giá vốn hàng bán / Phải trả người bán bình quân",
+    "inputs": {
+     "cogs": 2760593928931.0,
+     "avg_accounts_payable": 279464000949.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "days_payable_outstanding": {
+    "name": "days_payable_outstanding",
+    "name_vi": "Số ngày trả tiền bình quân (DPO)",
+    "group": "efficiency",
+    "value": 36.950150211293376,
+    "unit": "days",
+    "period": "2025",
+    "formula": "365 / Vòng quay khoản phải trả",
+    "inputs": {
+     "payables_turnover": 9.878173645108541
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cash_conversion_cycle": {
+    "name": "cash_conversion_cycle",
+    "name_vi": "Chu kỳ chuyển đổi tiền mặt (CCC)",
+    "group": "efficiency",
+    "value": 150.99132841093757,
+    "unit": "days",
+    "period": "2025",
+    "formula": "DIO + DSO - DPO",
+    "inputs": {
+     "dio": 141.47634121417244,
+     "dso": 46.465137408058524,
+     "dpo": 36.950150211293376
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": "CCC âm = thu tiền trước khi phải trả (rất tốt, VD bán lẻ)"
+   },
+   "revenue_growth": {
+    "name": "revenue_growth",
+    "name_vi": "Tăng trưởng doanh thu",
+    "group": "growth",
+    "value": 0.07822013940535381,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "(DT kỳ này - DT kỳ trước) / DT kỳ trước",
+    "inputs": {
+     "revenue_current": 5266962684050.0,
+     "revenue_previous": 4884867655092.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "net_profit_growth": {
+    "name": "net_profit_growth",
+    "name_vi": "Tăng trưởng lợi nhuận sau thuế",
+    "group": "growth",
+    "value": 0.09841499273471264,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "(LNST kỳ này - LNST kỳ trước) / |LNST kỳ trước|",
+    "inputs": {
+     "net_profit_current": 852354107582.0,
+     "net_profit_previous": 775985500216.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "asset_growth": {
+    "name": "asset_growth",
+    "name_vi": "Tăng trưởng tổng tài sản",
+    "group": "growth",
+    "value": -0.13178882130823685,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "(TTS kỳ này - TTS kỳ trước) / TTS kỳ trước",
+    "inputs": {
+     "total_assets_current": 5173881628997.0,
+     "total_assets_previous": 5959243276265.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "equity_growth": {
+    "name": "equity_growth",
+    "name_vi": "Tăng trưởng vốn chủ sở hữu",
+    "group": "growth",
+    "value": 0.010381592296956909,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "(VCSH kỳ này - VCSH kỳ trước) / VCSH kỳ trước",
+    "inputs": {
+     "equity_current": 4137265175952.0,
+     "equity_previous": 4094755097969.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "cfo_to_net_income": {
+    "name": "cfo_to_net_income",
+    "name_vi": "Chất lượng lợi nhuận (CFO/LNST)",
+    "group": "cash_flow",
+    "value": 1.4230795564838732,
+    "unit": "times",
+    "period": "2025",
+    "formula": "CFO / Lợi nhuận sau thuế",
+    "inputs": {
+     "cfo": 1212967705385.0,
+     "net_profit": 852354107582.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "< 0.5 nhiều năm liên tục là dấu hiệu đáng ngờ về chất lượng lợi nhuận"
+   },
+   "accruals_ratio": {
+    "name": "accruals_ratio",
+    "name_vi": "Tỷ lệ dồn tích (Accruals)",
+    "group": "cash_flow",
+    "value": -0.06478209862400058,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "(LNST - CFO) / Tổng tài sản bình quân",
+    "inputs": {
+     "net_profit": 852354107582.0,
+     "cfo": 1212967705385.0,
+     "avg_total_assets": 5566562452631.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": "> 0.1 nhiều năm: lợi nhuận chủ yếu là ghi sổ, không phải tiền thật"
+   },
+   "free_cash_flow": {
+    "name": "free_cash_flow",
+    "name_vi": "Dòng tiền tự do (FCF)",
+    "group": "cash_flow",
+    "value": 1181831302533.0,
+    "unit": "VND",
+    "period": "2025",
+    "formula": "CFO - |CAPEX|",
+    "inputs": {
+     "cfo": 1212967705385.0,
+     "capex": 31136402852.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "positive",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "fcf_margin": {
+    "name": "fcf_margin",
+    "name_vi": "Biên dòng tiền tự do",
+    "group": "cash_flow",
+    "value": 0.2243857367951272,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "FCF / Doanh thu thuần",
+    "inputs": {
+     "fcf": 1181831302533.0,
+     "revenue": 5266962684050.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "eps": {
+    "name": "eps",
+    "name_vi": "Lợi nhuận trên mỗi cổ phiếu (EPS)",
+    "group": "valuation",
+    "value": 6519.15656862836,
+    "unit": "VND",
+    "period": "2025",
+    "formula": "LNST (cổ đông công ty mẹ nếu có) / Số cổ phiếu lưu hành",
+    "inputs": {
+     "net_profit": 852354107582.0,
+     "shares_outstanding": 130746071.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pe_ratio": {
+    "name": "pe_ratio",
+    "name_vi": "Hệ số P/E",
+    "group": "valuation",
+    "value": 14.327006724989808,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Giá cổ phiếu / EPS",
+    "inputs": {
+     "price": 93400.0,
+     "eps": 6519.15656862836
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "pb_ratio": {
+    "name": "pb_ratio",
+    "name_vi": "Hệ số P/B",
+    "group": "valuation",
+    "value": 2.9516316967983682,
+    "unit": "times",
+    "period": "2025",
+    "formula": "Giá cổ phiếu / Giá trị sổ sách mỗi cổ phiếu",
+    "inputs": {
+     "price": 93400.0,
+     "book_value_per_share": 31643.5143657357
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "ev_ebitda": {
+    "name": "ev_ebitda",
+    "name_vi": "EV/EBITDA",
+    "group": "valuation",
+    "value": 10.680103748562145,
+    "unit": "times",
+    "period": "2025",
+    "formula": "(Vốn hóa + Tổng vay - Tiền) / EBITDA",
+    "inputs": {
+     "enterprise_value": 12081787366404.0,
+     "ebitda": 1131242509515.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   },
+   "dividend_yield": {
+    "name": "dividend_yield",
+    "name_vi": "Tỷ suất cổ tức",
+    "group": "valuation",
+    "value": 0.10706638115631692,
+    "unit": "percent",
+    "period": "2025",
+    "formula": "Cổ tức đã trả / Vốn hóa thị trường",
+    "inputs": {
+     "dividends_paid": 1307460710000.0,
+     "market_cap": 12211683031400.0
+    },
+    "sources": [],
+    "interpretation": "",
+    "benchmark": null,
+    "benchmark_source": "",
+    "signal": "neutral",
+    "confidence": 1.0,
+    "note": ""
+   }
+  }
+ },
+ "computation_notes": [
+  "[2022] total_assets: dùng số dư cuối kỳ (thiếu số đầu kỳ)",
+  "[2022] equity: dùng số dư cuối kỳ (thiếu số đầu kỳ)",
+  "[2022] inventory: dùng số dư cuối kỳ (thiếu số đầu kỳ)",
+  "[2022] accounts_receivable: dùng số dư cuối kỳ (thiếu số đầu kỳ)",
+  "[2022] accounts_payable: dùng số dư cuối kỳ (thiếu số đầu kỳ)"
+ ]
+}

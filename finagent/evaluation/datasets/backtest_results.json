@@ -1,0 +1,191 @@
+[
+ {
+  "company": "FLC Group",
+  "ticker": "FLC",
+  "use_case": "health_check",
+  "industry": "bất động sản",
+  "event_year": 2023,
+  "pit_cutoff": 2021,
+  "note": "Hủy niêm yết HOSE hiệu lực 20/02/2023 do vi phạm công bố thông tin (không nộp BCTC kiểm toán 2021/2022). CAVEAT: đây là sự kiện quản trị/công bố thông tin, mô hình dựa trên tỷ số tài chính khó bắt trực tiếp.",
+  "source": "https://tuoitre.vn/co-phieu-flc-bi-huy-niem-yet-20230214130704228.htm",
+  "ground_truth": {
+   "hose_warning": true,
+   "defaulted": false
+  },
+  "kind": "distress",
+  "point_in_time_periods": [
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ],
+  "finagent_risk_level": "CRITICAL",
+  "finagent_recommendation": "MONITOR"
+ },
+ {
+  "company": "Vietnam Airlines",
+  "ticker": "HVN",
+  "use_case": "health_check",
+  "industry": "hàng không",
+  "event_year": 2023,
+  "pit_cutoff": 2022,
+  "note": "Diện kiểm soát từ 2021 (âm vốn chủ sở hữu), hạn chế giao dịch 7/2023 do chậm nộp BCTC kiểm toán 2022.",
+  "source": "https://forbes.vn/am-von-chu-so-huu-co-phieu-vietnam-airlines-bi-han-che-giao-dich/",
+  "ground_truth": {
+   "hose_warning": true,
+   "defaulted": false
+  },
+  "kind": "distress",
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "CRITICAL",
+  "finagent_recommendation": "MONITOR"
+ },
+ {
+  "company": "Pomina",
+  "ticker": "POM",
+  "use_case": "credit_analysis",
+  "industry": "sản xuất",
+  "event_year": 2024,
+  "pit_cutoff": 2023,
+  "note": "Hủy niêm yết bắt buộc HOSE 10/05/2024: lỗ 2 năm liên tiếp (2022, 2023), âm vốn chủ sở hữu, chậm nộp BCTC kiểm toán 3 năm.",
+  "source": "https://baodautu.vn/co-phieu-thep-pomina-chinh-thuc-huy-niem-yet-bat-buoc-tu-ngay-105-d212745.html",
+  "ground_truth": {
+   "hose_warning": true,
+   "defaulted": false
+  },
+  "kind": "distress",
+  "point_in_time_periods": [
+   "2022",
+   "2023"
+  ],
+  "finagent_risk_level": "CRITICAL",
+  "finagent_recommendation": "APPROVE_WITH_CONDITIONS"
+ },
+ {
+  "company": "Novaland",
+  "ticker": "NVL",
+  "use_case": "credit_analysis",
+  "industry": "bất động sản",
+  "event_year": 2023,
+  "pit_cutoff": 2022,
+  "note": "Chậm/không thanh toán gốc-lãi nhiều lô trái phiếu trong 2023 (~5.900 tỷ), phải đàm phán gia hạn/tái cơ cấu nợ.",
+  "source": "https://vneconomy.vn/nvl-tiep-tuc-cham-thanh-toan-goc-va-lai-cho-lo-trai-phieu-nvlh2124002.htm",
+  "ground_truth": {
+   "hose_warning": false,
+   "defaulted": true
+  },
+  "kind": "distress",
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "CRITICAL",
+  "finagent_recommendation": "APPROVE_WITH_CONDITIONS"
+ },
+ {
+  "company": "HAGL Agrico",
+  "ticker": "HNG",
+  "use_case": "health_check",
+  "industry": "nông nghiệp",
+  "event_year": 2023,
+  "pit_cutoff": 2022,
+  "note": "Diện kiểm soát 12/04/2023 (lỗ 2021-2022), hủy niêm yết bắt buộc 6/9/2024 (lỗ 3 năm liên tiếp 2021-2023).",
+  "source": "https://cafef.vn/hagl-agrico-hng-bi-huy-niem-yet-bat-buoc-188240727065922666.chn",
+  "ground_truth": {
+   "hose_warning": true,
+   "defaulted": false
+  },
+  "kind": "distress",
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "CRITICAL",
+  "finagent_recommendation": "MONITOR"
+ },
+ {
+  "company": "CTCP FPT",
+  "ticker": "FPT",
+  "use_case": "health_check",
+  "industry": "công nghệ",
+  "pit_cutoff": 2022,
+  "kind": "control",
+  "ground_truth": {
+   "hose_warning": false,
+   "defaulted": false
+  },
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "MEDIUM",
+  "finagent_recommendation": "MONITOR"
+ },
+ {
+  "company": "CTCP Sữa Việt Nam",
+  "ticker": "VNM",
+  "use_case": "health_check",
+  "industry": "thực phẩm",
+  "pit_cutoff": 2022,
+  "kind": "control",
+  "ground_truth": {
+   "hose_warning": false,
+   "defaulted": false
+  },
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "LOW",
+  "finagent_recommendation": "MONITOR"
+ },
+ {
+  "company": "CTCP Tập đoàn Hòa Phát",
+  "ticker": "HPG",
+  "use_case": "credit_analysis",
+  "industry": "sản xuất",
+  "pit_cutoff": 2022,
+  "kind": "control",
+  "ground_truth": {
+   "hose_warning": false,
+   "defaulted": false
+  },
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "LOW",
+  "finagent_recommendation": "APPROVE_WITH_CONDITIONS"
+ },
+ {
+  "company": "CTCP Cơ Điện Lạnh",
+  "ticker": "REE",
+  "use_case": "health_check",
+  "industry": "năng lượng",
+  "pit_cutoff": 2022,
+  "kind": "control",
+  "ground_truth": {
+   "hose_warning": false,
+   "defaulted": false
+  },
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "MEDIUM",
+  "finagent_recommendation": "MONITOR"
+ },
+ {
+  "company": "CTCP Vàng bạc Đá quý Phú Nhuận",
+  "ticker": "PNJ",
+  "use_case": "health_check",
+  "industry": "bán lẻ",
+  "pit_cutoff": 2022,
+  "kind": "control",
+  "ground_truth": {
+   "hose_warning": false,
+   "defaulted": false
+  },
+  "point_in_time_periods": [
+   "2022"
+  ],
+  "finagent_risk_level": "MEDIUM",
+  "finagent_recommendation": "MONITOR"
+ }
+]

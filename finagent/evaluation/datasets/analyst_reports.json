@@ -1,1 +1,114 @@
-[]
+[
+ {
+  "company": "CTCP FPT",
+  "ticker": "FPT",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "KHẢ QUAN",
+  "analyst_source": "SSI Research 2024 — giá mục tiêu ~142.800-186.300đ",
+  "source_url": "https://stockbiz.vn/tin-tuc/fpt-vi-sao-fpt-duoc-nang-khuyen-nghi-len-kha-quan-muc-tieu-142800-dongcp/27602452",
+  "finagent_recommendation": "BUY",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "CTCP Tập đoàn Hòa Phát",
+  "ticker": "HPG",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "KHẢ QUAN",
+  "analyst_source": "VNDirect 06/2024 — giá mục tiêu 41.000đ (upside ~43%)",
+  "source_url": "https://24hmoney.vn/news/co-phieu-hpg-duoc-vndirect-ky-vong-tang-43-c1a2303619.html",
+  "finagent_recommendation": "SELL",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "CTCP Sữa Việt Nam",
+  "ticker": "VNM",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "TRUNG LẬP",
+  "analyst_source": "SSI Research cuối 2024 — hạ về TRUNG LẬP, giá mục tiêu 75.000đ",
+  "source_url": "https://vnbusiness.vn/loi-nhuan-quy-iv-tang-33-vi-sao-co-phieu-vnm-van-bi-khuyen-nghi-trung-lap.html",
+  "finagent_recommendation": "HOLD",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "CTCP Đầu tư Thế Giới Di Động",
+  "ticker": "MWG",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "MUA",
+  "analyst_source": "SSI Research 2024 — giá mục tiêu 77.000đ (upside ~27,9%)",
+  "source_url": "https://24hmoney.vn/news/co-phieu-mwg-duoc-khuyen-nghi-mua-ky-vong-tang-27-9-c1a2449437.html",
+  "finagent_recommendation": "SELL",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "CTCP Vàng bạc Đá quý Phú Nhuận",
+  "ticker": "PNJ",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "MUA",
+  "analyst_source": "VNDirect 2024 — giá mục tiêu 102.300đ",
+  "source_url": "https://finance.vietstock.vn/bao-cao-phan-tich/20759/pnj-khuyen-nghi-mua-voi-gia-muc-tieu-102300-dongco-phieu.htm",
+  "finagent_recommendation": "BUY",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "CTCP Tập đoàn Masan",
+  "ticker": "MSN",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "KHẢ QUAN",
+  "analyst_source": "SSI Research 2024 — nâng lên KHẢ QUAN, giá mục tiêu 93.400đ",
+  "source_url": "https://www.dnse.com.vn/senses/tin-tuc/masan-group-ssi-du-bao-loi-nhuan-quy-ii-dat-gap-4-lan-cung-ky-co-phieu-msn-ky-vong-tang-22-33816890",
+  "finagent_recommendation": "SELL",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "Tổng Công ty Khí Việt Nam",
+  "ticker": "GAS",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "TRUNG LẬP",
+  "analyst_source": "SSI Research 2024 — TRUNG LẬP, giá mục tiêu 106.000đ",
+  "source_url": "https://etime.danviet.vn/ly-do-khien-ssi-research-nang-gia-muc-tieu-co-phieu-gas-len-106000-dong-cp-20230717095941158-d113615.html",
+  "finagent_recommendation": "HOLD",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ },
+ {
+  "company": "CTCP Vinhomes",
+  "ticker": "VHM",
+  "period": "2023",
+  "pit_cutoff": 2023,
+  "analyst_recommendation": "KHẢ QUAN",
+  "analyst_source": "SSI Research 2024 — KHẢ QUAN, giá mục tiêu 69.400đ",
+  "source_url": "https://vinabull.vn/ban-viet-vcsc-khuyen-nghi-mua-co-phieu-vhm-vinhomes-a209.html",
+  "finagent_recommendation": "SELL",
+  "finagent_pit_periods": [
+   "2022",
+   "2023"
+  ]
+ }
+]

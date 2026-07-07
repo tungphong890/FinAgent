@@ -1,0 +1,17 @@
+{
+ "n": 10,
+ "risk_detection": {
+  "tp": 5,
+  "fp": 0,
+  "fn": 0,
+  "tn": 5,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "investment": {
+  "n_buy": 0,
+  "hit_rate_vs_index": null,
+  "avg_excess_return": null
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "source": "stockbiz.vn (web.stockbiz.vn) — nhà cung cấp dữ liệu tài chính chứng khoán VN",
+  "accessed": "2026-07-07",
+  "note": "Chỉ số do bên thứ ba (stockbiz) công bố, ĐỘC LẬP với calculator của FinAgent. stockbiz báo theo TTM (12 tháng gần nhất) / MRQ (quý gần nhất); FinAgent báo theo NĂM TÀI CHÍNH. Do đó chênh lệch kỳ là điều được dự kiến. Mục đích: kiểm tra độ chính xác độc lập ở mức bậc độ lớn + xu hướng, KHÔNG phải khớp tuyệt đối. Chênh lệch còn đến từ khác biệt định nghĩa (xem 'definition_note').",
+  "definition_note": {
+   "debt_to_equity": "stockbiz thường dùng NỢ VAY (interest-bearing debt)/VCSH; FinAgent dùng TỔNG NỢ PHẢI TRẢ/VCSH → FinAgent cao hơn một cách hệ thống.",
+   "roa_roe": "FinAgent dùng số dư bình quân (đầu+cuối kỳ)/2; nguồn TTM có thể dùng số dư cuối kỳ.",
+   "period": "stockbiz TTM/MRQ ≈ giữa 2025; FinAgent so kỳ gần nhất (năm 2025 theo dữ liệu vnstock)."
+  }
+ },
+ "FPT": {
+  "url": "https://web.stockbiz.vn/Stocks/FPT/Ratios.aspx",
+  "period_label": "TTM/MRQ (truy cập 2026-07-07)",
+  "ratios": {
+   "roe": 0.2847,
+   "roa": 0.1558,
+   "gross_profit_margin": 0.3583,
+   "net_profit_margin": 0.1669,
+   "current_ratio": 1.62,
+   "quick_ratio": 1.57,
+   "debt_to_equity": 0.71,
+   "eps": 5922.88
+  }
+ },
+ "VNM": {
+  "url": "https://web.stockbiz.vn/Stocks/VNM/Ratios.aspx",
+  "period_label": "TTM/MRQ (truy cập 2026-07-07)",
+  "ratios": {
+   "roe": 0.2768,
+   "roa": 0.1862,
+   "gross_profit_margin": 0.4172,
+   "net_profit_margin": 0.1538,
+   "current_ratio": 2.10,
+   "quick_ratio": 1.70,
+   "debt_to_equity": 0.51,
+   "eps": 4914.19
+  }
+ }
+}
