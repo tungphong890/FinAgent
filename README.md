@@ -72,7 +72,7 @@ docker compose up --build       # .env (có key) đặt cùng thư mục → htt
 ## Test
 
 ```bash
-python -m pytest        # 78 tests: calculators, matcher, anti-hallucination,
+python -m pytest        # 90 tests: calculators, matcher, anti-hallucination,
                         # document processor, end-to-end workflow (offline)
 ```
 
