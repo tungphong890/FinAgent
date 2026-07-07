@@ -32,7 +32,9 @@ from finagent.calculators.piotroski_fscore import compute_piotroski
 from finagent.calculators.ratio_calculator import RatioCalculator
 from finagent.core.state import FinAgentState
 from finagent.data.industry_benchmarks import get_benchmarks, is_financial_institution
-from finagent.data.market_data import fetch_market_data, fetch_peer_data
+from finagent.data.market_data import (
+    fetch_financial_statements, fetch_market_data, fetch_peer_data,
+)
 
 Progress = Callable[[str, str, str], None]
 
@@ -51,20 +53,29 @@ async def ingestion_node(state: FinAgentState, config: RunnableConfig) -> dict:
     updates: dict[str, Any] = {"warnings": [], "errors": []}
 
     ticker = state.get("company_code")
+    warnings: list[str] = []
     if ticker:
-        emit("ingestion", "info", f"Lấy dữ liệu thị trường cho {ticker} (vnstock)")
+        emit("ingestion", "info", f"Lấy dữ liệu cho {ticker} từ vnstock")
+        statements = await fetch_financial_statements(ticker)
         market = await fetch_market_data(ticker)
         peer = await fetch_peer_data(ticker)
+        if statements:
+            updates["vnstock_statements"] = statements
+            emit("ingestion", "info",
+                 f"BCTC {ticker} từ vnstock: các kỳ {', '.join(statements['periods'])}")
+        else:
+            warnings.append(f"Không lấy được BCTC từ vnstock cho {ticker} "
+                            "— cần upload file BCTC")
         if market:
             updates["market_data"] = market
-            emit("ingestion", "info",
-                 f"Giá {ticker}: {market.get('price'):,.0f} VND")
+            emit("ingestion", "info", f"Giá {ticker}: {market.get('price'):,.0f} VND")
         else:
-            updates["warnings"] = [f"Không lấy được dữ liệu thị trường cho {ticker} "
-                                   "— bỏ qua các chỉ số định giá"]
+            warnings.append(f"Không lấy được giá thị trường cho {ticker} "
+                            "— bỏ qua chỉ số định giá")
         if peer:
             updates["peer_data"] = peer
 
+    updates["warnings"] = warnings
     emit("ingestion", "finished", "Sẵn sàng trích xuất")
     return updates
 

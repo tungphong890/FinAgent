@@ -122,7 +122,7 @@ class SynthesisAgent(BaseAgent):
     name = "synthesis"
     tier = "smart"           # final decision uses the stronger model
     temperature = 0.2
-    max_tokens = 4096
+    max_tokens = 8192        # Pro thinking tokens count against this budget
 
     async def _run(self, state: FinAgentState, output: AgentOutput) -> None:
         use_case = UseCase(state.get("use_case", UseCase.HEALTH_CHECK.value))

@@ -105,7 +105,7 @@ class LLMProvider(ABC):
         start = time.monotonic()
         async for attempt in AsyncRetrying(
             stop=stop_after_attempt(settings.llm_max_retries),
-            wait=wait_exponential_jitter(initial=2, max=60),
+            wait=wait_exponential_jitter(initial=2, max=30),
             retry=retry_if_exception(_is_retryable),
             reraise=True,
         ):
@@ -122,31 +122,104 @@ class LLMProvider(ABC):
 class GeminiProvider(LLMProvider):
     name = "gemini"
 
-    def __init__(self, api_key: str) -> None:
-        if not api_key:
+    def __init__(self, api_keys: str | list[str]) -> None:
+        keys = [api_keys] if isinstance(api_keys, str) else list(api_keys)
+        keys = [k for k in keys if k]
+        if not keys:
             raise LLMError("GOOGLE_API_KEY chưa được cấu hình — xem .env.example")
         from google import genai  # lazy import: keeps mock/test paths dependency-free
-        self._client = genai.Client(api_key=api_key)
+        self._keys = keys
+        self._clients = [genai.Client(api_key=k) for k in keys]
+        self._active = 0  # index of the key currently in use
+
+    def _rotate(self) -> bool:
+        """Advance to the next key; returns False if none left to try."""
+        if self._active + 1 < len(self._clients):
+            self._active += 1
+            logger.warning(f"Gemini: chuyển sang API key #{self._active + 1}/{len(self._keys)}")
+            return True
+        return False
 
     async def _generate(self, prompt: str, system: str, model: str,
                         temperature: float, max_tokens: int, json_mode: bool) -> LLMResponse:
         from google.genai import types
+
+        # Gemini 2.5 are thinking models: reasoning tokens count against
+        # max_output_tokens and can truncate structured JSON before it closes.
+        # For JSON extraction we disable thinking on Flash (budget 0) and cap it
+        # on Pro (which requires a minimum), leaving room for the actual answer.
+        thinking = None
+        if json_mode:
+            budget = 0 if "flash" in model else 512
+            thinking = types.ThinkingConfig(thinking_budget=budget)
 
         config = types.GenerateContentConfig(
             system_instruction=system or None,
             temperature=temperature,
             max_output_tokens=max_tokens,
             response_mime_type="application/json" if json_mode else None,
+            thinking_config=thinking,
         )
-        result = await self._client.aio.models.generate_content(
-            model=model, contents=prompt, config=config,
-        )
+        # On a per-key quota/auth error, rotate to the backup key and retry
+        # in-place (tenacity in the base class handles transient network errors).
+        while True:
+            try:
+                result = await self._clients[self._active].aio.models.generate_content(
+                    model=model, contents=prompt, config=config,
+                )
+                break
+            except Exception as exc:
+                msg = str(exc).lower()
+                key_exhausted = any(k in msg for k in (
+                    "quota", "resource_exhausted", "permission", "api key",
+                    "invalid", "401", "403", "429"))
+                if key_exhausted and self._rotate():
+                    continue
+                raise
         usage = getattr(result, "usage_metadata", None)
         return LLMResponse(
             text=result.text or "",
             model=model,
             input_tokens=getattr(usage, "prompt_token_count", 0) or 0,
             output_tokens=getattr(usage, "candidates_token_count", 0) or 0,
+        )
+
+    async def generate_vision(self, prompt: str, image_bytes: list[bytes],
+                              model: str, mime_type: str = "image/png",
+                              max_tokens: int = 8192, limiter=None) -> LLMResponse:
+        """Multimodal call: text prompt + page images (used for OCR fallback)."""
+        from google.genai import types
+
+        import time as _time
+        start = _time.monotonic()
+        parts: list[Any] = [prompt]
+        parts.extend(types.Part.from_bytes(data=b, mime_type=mime_type)
+                     for b in image_bytes)
+        config = types.GenerateContentConfig(
+            temperature=0.0, max_output_tokens=max_tokens,
+            response_mime_type="application/json",
+        )
+        while True:
+            if limiter:
+                await limiter.acquire()
+            try:
+                result = await self._clients[self._active].aio.models.generate_content(
+                    model=model, contents=parts, config=config,
+                )
+                break
+            except Exception as exc:
+                msg = str(exc).lower()
+                if any(k in msg for k in ("quota", "resource_exhausted", "429",
+                                          "permission", "api key", "invalid",
+                                          "401", "403")) and self._rotate():
+                    continue
+                raise
+        usage = getattr(result, "usage_metadata", None)
+        return LLMResponse(
+            text=result.text or "", model=model,
+            input_tokens=getattr(usage, "prompt_token_count", 0) or 0,
+            output_tokens=getattr(usage, "candidates_token_count", 0) or 0,
+            elapsed_seconds=_time.monotonic() - start,
         )
 
 
@@ -232,7 +305,7 @@ class LLMClient:
     def _build(self, name: str) -> LLMProvider:
         settings = self.settings
         if name == "gemini":
-            return GeminiProvider(settings.google_api_key)
+            return GeminiProvider(settings.google_keys())
         if name == "groq":
             return GroqProvider(settings.groq_api_key)
         if name == "mock":
@@ -257,27 +330,134 @@ class LLMClient:
                 )
             raise LLMError(str(exc)) from exc
 
+    @property
+    def supports_vision(self) -> bool:
+        return isinstance(self.provider, GeminiProvider)
+
+    async def vision(self, prompt: str, image_bytes: list[bytes], *,
+                     tier: str = "fast", mime_type: str = "image/png",
+                     max_tokens: int = 8192) -> LLMResponse:
+        """Multimodal OCR call. Only supported on the Gemini provider."""
+        if not isinstance(self.provider, GeminiProvider):
+            raise LLMError("Vision/OCR chỉ hỗ trợ với provider Gemini")
+        model = self.settings.model_smart if tier == "smart" else self.settings.model_fast
+        return await self.provider.generate_vision(
+            prompt, image_bytes, model=model, mime_type=mime_type,
+            max_tokens=max_tokens, limiter=self.limiter)
+
 
 _JSON_FENCE_RE = re.compile(r"```(?:json)?\s*(.*?)```", re.DOTALL)
 
 
+def _repair_truncated_json(text: str) -> Optional[str]:
+    """Best-effort repair of JSON truncated mid-output (thinking-model cutoff).
+
+    Walks once, recording the last position at which the document is legally
+    closeable (just after a complete value or container), then re-appends the
+    open containers' closers. A truncated key or partial literal is dropped.
+    """
+    starts = [i for i in (text.find("{"), text.find("[")) if i != -1]
+    if not starts:
+        return None
+    s = text[min(starts):]
+    n = len(s)
+    closers: list[str] = []
+    in_string = escaped = False
+    expect = "value"          # value | key | colon | comma
+    best: Optional[tuple[int, str]] = None
+
+    def mark(length: int) -> None:
+        nonlocal best
+        best = (length, "".join(reversed(closers)))
+
+    i = 0
+    while i < n:
+        ch = s[i]
+        if in_string:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+                if expect == "value":       # a value string just completed
+                    expect = "comma"
+                    mark(i + 1)
+                elif expect == "key":
+                    expect = "colon"
+            i += 1
+            continue
+        if ch in " \t\r\n":
+            i += 1
+        elif ch == '"':
+            in_string = True
+            i += 1
+        elif ch == "{":
+            closers.append("}")
+            expect = "key"
+            i += 1
+        elif ch == "[":
+            closers.append("]")
+            expect = "value"
+            i += 1
+        elif ch in "}]":
+            if closers:
+                closers.pop()
+            expect = "comma"
+            mark(i + 1)
+            i += 1
+        elif ch == ":":
+            expect = "value"
+            i += 1
+        elif ch == ",":
+            expect = "key" if closers and closers[-1] == "}" else "value"
+            i += 1
+        else:                                # a literal: number/true/false/null
+            j = i
+            while j < n and (s[j].isalnum() or s[j] in ".-+"):
+                j += 1
+            if j < n:                        # literal is complete (delimiter follows)
+                expect = "comma"
+                mark(j)
+            i = j if j > i else i + 1
+    if best is None:
+        return None
+    length, tail = best
+    return s[:length] + tail
+
+
 def parse_json_response(text: str) -> Any:
-    """Robustly parse JSON out of an LLM response (fences, prose wrapping)."""
+    """Robustly parse JSON out of an LLM response (fences, prose, truncation)."""
     candidates = [text.strip()]
     fence = _JSON_FENCE_RE.search(text)
     if fence:
         candidates.insert(0, fence.group(1).strip())
-    start, end = text.find("{"), text.rfind("}")
-    if start != -1 and end > start:
-        candidates.append(text[start:end + 1])
-    start, end = text.find("["), text.rfind("]")
-    if start != -1 and end > start:
-        candidates.append(text[start:end + 1])
+    # Extract by the top-level bracket only (whichever opens first), so an inner
+    # array/object isn't mistaken for the whole document.
+    obj_start, arr_start = text.find("{"), text.find("[")
+    top_is_array = arr_start != -1 and (obj_start == -1 or arr_start < obj_start)
+    if top_is_array:
+        end = text.rfind("]")
+        if end > arr_start:
+            candidates.append(text[arr_start:end + 1])
+    else:
+        end = text.rfind("}")
+        if obj_start != -1 and end > obj_start:
+            candidates.append(text[obj_start:end + 1])
     for candidate in candidates:
         try:
             return json.loads(candidate)
         except (json.JSONDecodeError, ValueError):
             continue
+    # Last resort: repair a truncated document
+    repaired = _repair_truncated_json(text)
+    if repaired:
+        try:
+            result = json.loads(repaired)
+            logger.warning("JSON output bị cắt cụt — đã repair (một số trường có thể thiếu)")
+            return result
+        except (json.JSONDecodeError, ValueError):
+            pass
     raise LLMOutputParseError(f"Không parse được JSON từ output LLM: {text[:300]}...")
 
 

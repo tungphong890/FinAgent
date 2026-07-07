@@ -99,6 +99,19 @@ class PeriodView:
             return None
         return cfo - abs(capex or 0.0)
 
+    def net_debt_repayment(self) -> Number:
+        """Net principal repaid = |repayment| - |new borrowings|, floored at 0.
+
+        Companies with revolving working-capital facilities show huge GROSS
+        repayments that merely roll over; only NET deleveraging is a real debt-
+        service burden. Prevents false-critical DSCR for healthy borrowers.
+        """
+        rep = self.g("debt_repayment")
+        if rep is None:
+            return None
+        proceeds = self.g("debt_proceeds")
+        return max(0.0, abs(rep) - abs(proceeds or 0.0))
+
 
 class RatioDef:
     def __init__(
@@ -261,15 +274,16 @@ def _defs() -> list[RatioDef]:
           lambda v: {"ebit": v.ebit(), "interest_expense": v.g("interest_expense")},
           unit="times", thresholds={"critical_low": 1.5, "warning_low": 2.0}),
         R("debt_service_coverage", "Khả năng trả nợ (DSCR)", "solvency",
-          "CFO / (Chi phí lãi vay + Nợ gốc đã trả trong kỳ)",
+          "CFO / (Chi phí lãi vay + Nợ gốc trả ròng trong kỳ)",
           lambda v: safe_div(
               v.g("cfo"),
               None if v.g("interest_expense") is None and v.g("debt_repayment") is None
-              else (v.g("interest_expense") or 0.0) + abs(v.g("debt_repayment") or 0.0)),
+              else (v.g("interest_expense") or 0.0) + (v.net_debt_repayment() or 0.0)),
           lambda v: {"cfo": v.g("cfo"), "interest_expense": v.g("interest_expense"),
-                     "debt_repayment": _abs(v.g("debt_repayment"))},
+                     "net_debt_repayment": v.net_debt_repayment()},
           unit="times", thresholds={"critical_low": 1.0, "warning_low": 1.25},
-          note="Chỉ số quan trọng nhất cho phân tích tín dụng"),
+          note="Nợ gốc tính ròng (trả - vay mới) để tránh sai lệch do quay vòng "
+               "vốn ngắn hạn. Chỉ số quan trọng nhất cho phân tích tín dụng"),
         R("net_debt_to_ebitda", "Nợ ròng / EBITDA", "solvency",
           "(Vay ngắn hạn + Vay dài hạn - Tiền) / EBITDA",
           lambda v: safe_div(v.net_debt(), v.ebitda()),

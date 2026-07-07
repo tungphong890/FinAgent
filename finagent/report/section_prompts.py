@@ -19,6 +19,8 @@ class SectionSpec:
     prompt: str
     context_keys: list[str] = field(default_factory=list)  # which context blocks to include
     deterministic: bool = False   # True = built by Python, no LLM
+    tier: str = "fast"            # LLM tier: "fast" (flash) for most, "smart" (pro)
+                                  # for the highest-stakes narrative sections
 
 
 COMMON_RULES = """
@@ -119,7 +121,8 @@ _CREDIT_DECISION = SectionSpec(
    yêu cầu báo cáo định kỳ...)
 4. Kịch bản base/bull/bear với xác suất
 5. Giới hạn và giả định của phân tích
-300-600 từ.""")
+300-600 từ.""",
+    tier="smart")
 
 # Investment-specific
 _INDUSTRY = SectionSpec(
@@ -153,7 +156,8 @@ _INVESTMENT_REC = SectionSpec(
     context_keys=["company", "synthesis", "valuation"],
     prompt="""Viết KHUYẾN NGHỊ ĐẦU TƯ cuối cùng: recommendation (MUA/GIỮ/BÁN) +
 confidence + lập luận tổng hợp + vùng giá hợp lý + điều kiện theo dõi +
-kịch bản với xác suất + giới hạn phân tích. 300-500 từ.""")
+kịch bản với xác suất + giới hạn phân tích. 300-500 từ.""",
+    tier="smart")
 
 # Health-check specific
 _SCORECARD = SectionSpec(
@@ -188,7 +192,8 @@ _ACTION_PLAN = SectionSpec(
     context_keys=["company", "synthesis", "risk_flags"],
     prompt="""Viết KẾ HOẠCH HÀNH ĐỘNG 3-6 THÁNG dạng bảng markdown:
 hành động | ưu tiên | thời hạn | chỉ số đo lường | mục tiêu.
-Ưu tiên theo mức nghiêm trọng của rủi ro. 250-400 từ.""")
+Ưu tiên theo mức nghiêm trọng của rủi ro. 250-400 từ.""",
+    tier="smart")
 
 # Deterministic appendices (Python-generated)
 _APPENDIX_RATIOS = SectionSpec(

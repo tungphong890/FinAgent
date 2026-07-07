@@ -60,9 +60,20 @@ class RawDocument:
     table_quality: float = 0.0         # 0-1: share of rows parsed cleanly
     issues: list[str] = field(default_factory=list)
 
+    path: Optional[str] = None         # source path (needed for OCR rendering)
+
     @property
     def full_text(self) -> str:
         return "\n".join(self.text_by_page[k] for k in sorted(self.text_by_page))
+
+    @property
+    def is_scanned(self) -> bool:
+        """Heuristic: an image/scanned PDF yields almost no extractable text."""
+        if self.kind != "pdf":
+            return False
+        chars = len(self.full_text.strip())
+        pages = max(1, len(self.text_by_page))
+        return not self.lines and (chars / pages) < 80
 
 
 def parse_cell_number(cell: object) -> Optional[float]:
@@ -143,7 +154,7 @@ def process_pdf(pdf_path: str | Path) -> RawDocument:
     import pdfplumber
 
     path = Path(pdf_path)
-    doc = RawDocument(name=path.name, kind="pdf")
+    doc = RawDocument(name=path.name, kind="pdf", path=str(path))
     parsed_rows = total_rows = 0
     current_section: Optional[str] = None
 
@@ -172,9 +183,11 @@ def process_pdf(pdf_path: str | Path) -> RawDocument:
         _pymupdf_fallback(path, doc)
 
     doc.table_quality = parsed_rows / total_rows if total_rows else 0.0
-    if not doc.lines and not doc.full_text.strip():
-        raise DocumentError(
-            f"{path.name}: không đọc được nội dung (PDF scan/ảnh? Cần OCR — chưa hỗ trợ)")
+    if doc.is_scanned:
+        # Not an error: the extraction agent will OCR this via Gemini vision.
+        doc.issues.append("PDF không có text (scan/ảnh) — sẽ dùng OCR (Gemini vision)")
+    elif not doc.lines and not doc.full_text.strip():
+        raise DocumentError(f"{path.name}: không đọc được nội dung")
     return doc
 
 
@@ -190,11 +203,29 @@ def _pymupdf_fallback(path: Path, doc: RawDocument) -> None:
         doc.issues.append(f"PyMuPDF fallback thất bại: {exc}")
 
 
+def render_pdf_pages(pdf_path: str | Path, max_pages: int = 12,
+                     dpi: int = 150) -> list[bytes]:
+    """Render PDF pages to PNG bytes for OCR (Gemini vision).
+
+    Capped at max_pages to bound cost; BCTC core statements are early pages.
+    """
+    import fitz  # PyMuPDF
+
+    images: list[bytes] = []
+    zoom = dpi / 72.0
+    matrix = fitz.Matrix(zoom, zoom)
+    with fitz.open(pdf_path) as pdf:
+        for page in pdf[:max_pages]:
+            pix = page.get_pixmap(matrix=matrix)
+            images.append(pix.tobytes("png"))
+    return images
+
+
 def process_excel(excel_path: str | Path) -> RawDocument:
     import openpyxl
 
     path = Path(excel_path)
-    doc = RawDocument(name=path.name, kind="excel")
+    doc = RawDocument(name=path.name, kind="excel", path=str(path))
     parsed_rows = total_rows = 0
     try:
         wb = openpyxl.load_workbook(path, data_only=True, read_only=True)

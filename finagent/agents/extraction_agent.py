@@ -57,14 +57,23 @@ class ExtractionAgent(BaseAgent):
 
     async def _run(self, state: FinAgentState, output: AgentOutput) -> None:
         documents = state.get("raw_documents") or []
-        if not documents:
-            raise ValueError("Không có tài liệu đầu vào")
+        vnstock = state.get("vnstock_statements")
+        if not documents and not vnstock:
+            raise ValueError("Không có dữ liệu đầu vào (cần file BCTC hoặc mã cổ phiếu niêm yết)")
 
         statements: dict[str, dict[str, dict[str, dict]]] = {
             "balance_sheet": {}, "income_statement": {}, "cash_flow": {},
         }
         issues: list[str] = []
         notes_text_parts: list[str] = []
+
+        # Seed from vnstock (authoritative for listed companies); uploaded
+        # documents then fill any gaps.
+        if vnstock:
+            seeded = self._seed_from_vnstock(vnstock, statements)
+            output.reasoning_chain.append(
+                f"Nạp {seeded} số liệu BCTC từ vnstock cho các kỳ "
+                f"{', '.join(vnstock.get('periods', []))}")
 
         for doc_info in documents:
             path = doc_info.get("path")
@@ -79,7 +88,11 @@ class ExtractionAgent(BaseAgent):
 
             notes_text_parts.append(self._collect_notes_text(raw))
 
-            if mapped < 5 and raw.full_text.strip():
+            if raw.is_scanned:
+                output.reasoning_chain.append(
+                    f"[{raw.name}] PDF scan/ảnh → OCR bằng Gemini vision")
+                await self._ocr_fallback(raw, statements, issues, output)
+            elif mapped < 5 and raw.full_text.strip():
                 output.reasoning_chain.append(
                     f"[{raw.name}] quá ít dòng map được → dùng LLM extraction fallback")
                 await self._llm_fallback(raw, statements, issues, output)
@@ -108,6 +121,26 @@ class ExtractionAgent(BaseAgent):
             output.status = "partial"
 
     # ------------------------------------------------------------------
+    @staticmethod
+    def _seed_from_vnstock(
+        vnstock: dict,
+        statements: dict[str, dict[str, dict[str, dict]]],
+    ) -> int:
+        """Load pre-fetched vnstock facts into the statement buckets."""
+        mapping = {"balance_sheet": "balance_sheet",
+                   "income_statement": "income_statement",
+                   "cash_flow_statement": "cash_flow"}
+        count = 0
+        for src_key, dst_key in mapping.items():
+            for period, facts in (vnstock.get(src_key) or {}).items():
+                bucket = statements[dst_key].setdefault(str(period), {})
+                for field, fact in (facts or {}).items():
+                    fact = dict(fact)
+                    fact.setdefault("_match_score", 95.0)
+                    bucket[field] = fact
+                    count += 1
+        return count
+
     def _deterministic_map(
         self, raw: RawDocument,
         statements: dict[str, dict[str, dict[str, dict]]],
@@ -192,12 +225,60 @@ class ExtractionAgent(BaseAgent):
         except Exception as exc:
             issues.append(f"[{raw.name}] LLM extraction thất bại: {exc}")
             return
+        self._ingest_parsed_json(parsed, raw, statements, issues, confidence=0.75)
 
+    async def _ocr_fallback(
+        self, raw: RawDocument,
+        statements: dict[str, dict[str, dict[str, dict]]],
+        issues: list[str], output: AgentOutput,
+    ) -> None:
+        """OCR a scanned PDF via Gemini vision → structured JSON extraction."""
+        from finagent.data.document_processor import render_pdf_pages
+
+        if not self.llm.supports_vision:
+            issues.append(f"[{raw.name}] PDF scan nhưng provider không hỗ trợ OCR (cần Gemini)")
+            return
+        if not raw.path:
+            issues.append(f"[{raw.name}] thiếu đường dẫn file để OCR")
+            return
+        try:
+            images = render_pdf_pages(raw.path)
+        except Exception as exc:
+            issues.append(f"[{raw.name}] render PDF sang ảnh thất bại: {exc}")
+            return
+        output.reasoning_chain.append(f"[{raw.name}] OCR {len(images)} trang ảnh")
+
+        field_list = ", ".join(
+            f for schema in ("balance_sheet", "income_statement", "cash_flow")
+            for f in ALL_SCHEMAS[schema])
+        system = EXTRACTION_SYSTEM_PROMPT.replace("{field_list}", field_list)
+        prompt = (system + "\n\nĐây là các trang ảnh scan của báo cáo tài chính. "
+                  "Đọc kỹ từng con số trong bảng và trả về JSON theo schema trên.")
+        try:
+            response = await self.llm.vision(prompt, images, tier="smart",
+                                             max_tokens=8192)
+            output.token_count += response.total_tokens
+            from finagent.core.llm import parse_json_response
+            parsed = parse_json_response(response.text)
+        except Exception as exc:
+            issues.append(f"[{raw.name}] OCR (Gemini vision) thất bại: {exc}")
+            return
+        # OCR confidence is lower than born-digital extraction
+        self._ingest_parsed_json(parsed, raw, statements, issues, confidence=0.65,
+                                 default_section="OCR")
+
+    def _ingest_parsed_json(
+        self, parsed: dict, raw: RawDocument,
+        statements: dict[str, dict[str, dict[str, dict]]],
+        issues: list[str], confidence: float, default_section: str = "",
+    ) -> None:
+        """Merge an LLM/OCR JSON extraction into the statement buckets."""
+        if not isinstance(parsed, dict):
+            issues.append(f"[{raw.name}] output extraction không phải JSON hợp lệ")
+            return
         multiplier = float(parsed.get("unit_multiplier") or raw.unit_multiplier or 1.0)
-        for stmt_key, stmt_name in [("balance_sheet", "balance_sheet"),
-                                    ("income_statement", "income_statement"),
-                                    ("cash_flow", "cash_flow")]:
-            for period, fields in (parsed.get(stmt_key) or {}).items():
+        for stmt_name in ("balance_sheet", "income_statement", "cash_flow"):
+            for period, fields in (parsed.get(stmt_name) or {}).items():
                 bucket = statements[stmt_name].setdefault(str(period), {})
                 for field, item in (fields or {}).items():
                     if field not in ALL_SCHEMAS[stmt_name] or not isinstance(item, dict):
@@ -205,22 +286,26 @@ class ExtractionAgent(BaseAgent):
                     value = item.get("value")
                     if value is None or field in bucket:
                         continue
+                    try:
+                        value = float(value)
+                    except (TypeError, ValueError):
+                        continue
                     fact = FinancialFact(
                         name=field,
-                        value=float(value) * multiplier,
+                        value=value * multiplier,
                         unit="VND",
                         period=str(period),
                         source=SourceReference(
                             document_name=raw.name,
                             page_number=item.get("page"),
-                            section=self._section_label(stmt_name),
+                            section=default_section or self._section_label(stmt_name),
                             line_item=str(item.get("line", "")),
-                            raw_value=float(value),
+                            raw_value=value,
                             unit=f"x{multiplier:g}",
                         ),
-                        confidence=0.75,  # LLM-extracted: lower than table-parsed
+                        confidence=confidence,
                     ).model_dump()
-                    fact["_match_score"] = 75.0
+                    fact["_match_score"] = confidence * 100
                     bucket[field] = fact
         issues.extend(str(i) for i in (parsed.get("issues") or []))
 

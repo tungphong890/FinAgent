@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+data/
+*.db
+*.sqlite*
+.env
+logs/
+finagent/evaluation/datasets/real_financials/
+FINAGENT_MASTER_DESIGN.md

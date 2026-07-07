@@ -3,7 +3,45 @@
 Quy ước từ `FINAGENT_MASTER_DESIGN.md`: mọi thay đổi so với thiết kế gốc được
 ghi lại tại đây kèm lý do.
 
-## 2026-07-07 — Foundation build (v0.1.0)
+## 2026-07-07 (chiều) — Real-data hardening (v0.2.0)
+
+Chạy thật với Gemini 2.5 + dữ liệu vnstock thật, phát hiện & sửa các vấn đề chỉ
+lộ ra khi chạy thực tế:
+
+1. **Gemini 2.5 là thinking model → JSON bị cắt cụt.** Token "suy nghĩ" tính vào
+   `max_output_tokens`, làm JSON output bị cắt giữa chừng → hầu hết agent fail
+   parse. Sửa: (a) tắt thinking (`thinking_budget=0`) cho JSON call trên Flash,
+   cap 512 trên Pro; (b) tăng max_tokens synthesis lên 8192; (c) thêm
+   `_repair_truncated_json` khôi phục JSON bị cắt (đóng string/bracket dở).
+2. **DSCR sai cho DN quay vòng vốn ngắn hạn.** DSCR dùng TỔNG trả nợ gốc →
+   FPT/HPG (vay-trả revolving hàng chục nghìn tỷ/năm) bị DSCR ~0.27 (CRITICAL giả).
+   Sửa: dùng nợ gốc trả **RÒNG** = max(0, |trả| - |vay mới|). FPT DSCR 0.27→12.5,
+   HPG hiển thị 2.4-5.6 (đúng thực tế, khớp ICR).
+3. **vnstock 3.x → API mới `vnstock.api`** (3.x deprecated). Adapter mới
+   `market_data.py` lấy TRỰC TIẾP toàn bộ BS/IS/CF map sang schema chuẩn →
+   **công ty niêm yết không cần upload PDF**. Balance sheet cân bằng khớp 0.0.
+   Xử lý lỗi banner Unicode của vnstock trên Windows (redirect stdout).
+   Chuẩn hóa dấu: interest/cogs/opex về dương (calculator cần).
+4. **OCR cho PDF scan/ảnh.** `render_pdf_pages` (PyMuPDF) → Gemini vision
+   (`LLMClient.vision`) trích xuất JSON. Kích hoạt khi `RawDocument.is_scanned`.
+5. **Key rotation.** Hỗ trợ `GOOGLE_API_KEY_BACKUP`; tự xoay key khi gặp
+   quota/auth error (429/403/quota).
+6. **Report tăng tốc:** phần lớn mục dùng Flash (`tier="fast"`), chỉ mục quyết
+   định (credit_decision/investment_recommendation/action_plan) dùng Pro. RPM 8→10.
+7. **Dataset thật:** `evaluation/dataset_builder.py` lấy dữ liệu thật 8 công ty
+   HOSE đa ngành (FPT, MWG, PNJ, HPG, VNM, MSN, SAB, VHM) → cache +
+   `ground_truth_ratios_real.json`. EVAL 1 = **100%** trên 8×31 chỉ số từ BCTC.
+   `backtest_companies.json` có 5 case distress công khai (FLC, HVN, POM, NVL, HNG).
+8. **Docker:** Dockerfile + docker-compose, đã build & test container (health OK).
+
+Kết quả chạy thật đã kiểm chứng:
+- FPT (đầu tư): HOLD, risk MEDIUM, báo cáo ~9.500 từ
+- HPG (tín dụng): APPROVE_WITH_CONDITIONS, risk HIGH, ~12.600 từ, covenant đầy đủ
+- 90 tests pass (offline, mock).
+
+---
+
+## 2026-07-07 (sáng) — Foundation build (v0.1.0)
 
 ### Thay đổi so với design doc (đã thống nhất với chủ đồ án)
 

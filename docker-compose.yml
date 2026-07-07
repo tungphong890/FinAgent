@@ -1,0 +1,21 @@
+services:
+  finagent:
+    build: .
+    image: finagent:0.1.0
+    container_name: finagent
+    ports:
+      - "8000:8000"
+    environment:
+      # Provide keys via a .env file next to this compose file (not committed)
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      GOOGLE_API_KEY_BACKUP: ${GOOGLE_API_KEY_BACKUP:-}
+      FINAGENT_LLM_PROVIDER: ${FINAGENT_LLM_PROVIDER:-gemini}
+      FINAGENT_MODEL_FAST: ${FINAGENT_MODEL_FAST:-gemini-2.5-flash}
+      FINAGENT_MODEL_SMART: ${FINAGENT_MODEL_SMART:-gemini-2.5-pro}
+      FINAGENT_LLM_RPM: ${FINAGENT_LLM_RPM:-8}
+    volumes:
+      - finagent-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  finagent-data:

@@ -81,9 +81,21 @@ class TestSolvency:
         assert val(computed, "2023", "interest_coverage") == pytest.approx(178 / 33)
 
     def test_dscr_handles_negative_repayment_convention(self, computed):
-        # debt_repayment stored as -70 (outflow) → denominator = 33 + 70
+        # debt_repayment stored as -70 (outflow), no proceeds → denom = 33 + 70
         assert val(computed, "2023", "debt_service_coverage") == pytest.approx(
             125 / (33 + 70))
+
+    def test_dscr_uses_net_repayment_for_revolving_debt(self):
+        # A company that rolls over working-capital debt: huge gross repayment
+        # but offset by new borrowings → net principal burden ~0, DSCR healthy.
+        calc = RatioCalculator()
+        data = {"cfo": 100.0, "interest_expense": 10.0,
+                "debt_repayment": -900.0, "debt_proceeds": 880.0}
+        ratios, _ = calc.compute_period(data, None, "2023")
+        # net repayment = max(0, 900 - 880) = 20 → DSCR = 100 / (10 + 20)
+        assert ratios["debt_service_coverage"].value == pytest.approx(100 / 30)
+        # NOT the false-critical 100/(10+900) that gross repayment would give
+        assert ratios["debt_service_coverage"].value > 1.0
 
 
 class TestEfficiency:

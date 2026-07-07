@@ -22,7 +22,9 @@ from finagent.agents.context_builder import (
     company_header, facts_summary, fmt_money, fmt_ratio, merged_statements,
     ratio_lines, scores_summary,
 )
-from finagent.core.anti_hallucination import KnownValueIndex, ground_narrative
+from finagent.core.anti_hallucination import (
+    KnownValueIndex, extract_numeric_claims, ground_narrative,
+)
 from finagent.core.config import get_settings
 from finagent.core.llm import get_llm
 from finagent.core.state import FinAgentState
@@ -256,7 +258,7 @@ async def generate_section(spec: SectionSpec, blocks: dict[str, str],
     system = ("Bạn là chuyên gia viết báo cáo phân tích tài chính chuyên nghiệp "
               "bằng tiếng Việt. Chỉ dùng số liệu trong dữ liệu đầu vào.")
 
-    response = await llm.generate(prompt, system=system, tier="smart",
+    response = await llm.generate(prompt, system=system, tier=spec.tier,
                                   temperature=0.2,
                                   max_tokens=settings.max_tokens_per_section)
     token_sink.append(response.usage_record(f"report:{spec.key}"))
@@ -267,7 +269,7 @@ async def generate_section(spec: SectionSpec, blocks: dict[str, str],
         logger.info(f"Section {spec.key} too short ({word_count} words) — retrying")
         retry_prompt = prompt + RETRY_SUFFIX.format(
             word_count=word_count, min_words=spec.min_words)
-        response = await llm.generate(retry_prompt, system=system, tier="smart",
+        response = await llm.generate(retry_prompt, system=system, tier=spec.tier,
                                       temperature=0.25,
                                       max_tokens=settings.max_tokens_per_section)
         token_sink.append(response.usage_record(f"report:{spec.key}:retry"))
@@ -305,6 +307,11 @@ async def generate_report(state: FinAgentState,
     index.add_from_scores(state.get("market_data") or {})
     for key in ("bull_case", "bear_case", "synthesis"):
         index.add_from_scores((state.get(key) or {}).get("data") or {})
+    # Numbers the LLM legitimately copies from the deterministic valuation /
+    # stress-test blocks (e.g. peer P/E, DCF fair value) must count as grounded.
+    for block_key in ("valuation", "stress_test"):
+        for value, _unit in extract_numeric_claims(blocks.get(block_key, "")):
+            index.add(value)
     for spec in specs:
         if spec.deterministic:
             continue

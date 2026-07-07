@@ -171,6 +171,7 @@ class FinAgentState(TypedDict, total=False):
     analysis_date: str                  # ISO date
     raw_documents: list[dict]           # [{type, path, name}]
     user_notes: str                     # free-form context from the user
+    vnstock_statements: Optional[dict]  # BS/IS/CF pre-fetched from vnstock (listed cos)
 
     # --- EXTRACTED DATA (per-year dicts of FinancialFact dumps) ---
     periods: list[str]                  # e.g. ["2021", "2022", "2023"] oldest→newest

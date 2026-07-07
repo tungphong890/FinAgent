@@ -34,13 +34,20 @@ copy .env.example .env
 # → điền GOOGLE_API_KEY (miễn phí: https://aistudio.google.com/apikey)
 ```
 
+Cần 2 (hoặc 1) `GOOGLE_API_KEY` trong `.env` — key thứ 2 làm backup, tự xoay khi
+key đầu hết quota.
+
 ## Chạy
 
 ```bash
 # Web UI (khuyến nghị cho demo)
 python main.py serve            # → http://localhost:8000
 
-# CLI
+# CLI — công ty NIÊM YẾT: chỉ cần mã CK, tự lấy BCTC + giá từ vnstock
+python main.py analyze --company "CTCP FPT" --ticker FPT \
+    --use-case investment_analysis --industry "công nghệ"
+
+# CLI — công ty CHƯA niêm yết: upload file BCTC (PDF/Excel, hỗ trợ cả PDF scan qua OCR)
 python main.py analyze --company "CTCP ABC" --use-case credit_analysis \
     --files bctc_2022.pdf bctc_2023.pdf --industry "sản xuất"
 
@@ -48,6 +55,19 @@ python main.py analyze --company "CTCP ABC" --use-case credit_analysis \
 set FINAGENT_LLM_PROVIDER=mock
 python main.py serve
 ```
+
+## Docker
+
+```bash
+docker compose up --build       # .env (có key) đặt cùng thư mục → http://localhost:8000
+```
+
+## Nguồn dữ liệu
+
+- **Công ty niêm yết:** tự động lấy toàn bộ BCTC (CĐKT/KQKD/LCTT) + giá cổ phiếu +
+  số cổ phiếu từ thư viện `vnstock` (API VCI/TCBS) — không cần upload gì.
+- **Công ty chưa niêm yết / dữ liệu riêng:** upload PDF/Excel. PDF scan/ảnh được
+  OCR bằng Gemini vision.
 
 ## Test
 

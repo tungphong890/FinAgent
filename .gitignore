@@ -28,3 +28,6 @@ Thumbs.db
 
 # Large model caches
 .cache/
+
+# build/run logs
+data/*.log
