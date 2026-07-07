@@ -11,7 +11,10 @@ config["configurable"]["progress"] — signature (node, status, message).
 
 from __future__ import annotations
 
+import re
 import time
+import unicodedata
+from datetime import datetime
 from typing import Any, Callable, Optional
 
 from langchain_core.runnables import RunnableConfig
@@ -264,6 +267,32 @@ async def degraded_synthesis_node(state: FinAgentState, config: RunnableConfig) 
     }
 
 
+_USE_CASE_SLUG = {"credit_analysis": "tin-dung",
+                  "investment_analysis": "dau-tu",
+                  "health_check": "suc-khoe"}
+
+
+def _slugify(text: str, max_len: int = 24) -> str:
+    """ASCII, filesystem-safe slug (strips Vietnamese diacritics)."""
+    text = text.replace("đ", "d").replace("Đ", "D")
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    text = re.sub(r"[^A-Za-z0-9]+", "-", text).strip("-")
+    return text[:max_len].strip("-") or "cty"
+
+
+def _report_stem(state: FinAgentState) -> str:
+    """Human-readable report filename: <TICKER|company>_<loại>_<ngày>_<giờ>.
+
+    e.g. FPT_dau-tu_2026-07-07_1530. The trailing time keeps repeated runs of
+    the same company/date from overwriting each other while staying readable.
+    """
+    code = (state.get("company_code") or "").strip() or _slugify(
+        state.get("company_name", ""))
+    use_case = _USE_CASE_SLUG.get(state.get("use_case", ""), "bao-cao")
+    day = state.get("analysis_date") or datetime.now().date().isoformat()
+    return f"{code}_{use_case}_{day}_{datetime.now().strftime('%H%M')}"
+
+
 async def report_node(state: FinAgentState, config: RunnableConfig) -> dict:
     from finagent.core.config import get_settings
     from finagent.report.generator import generate_report
@@ -279,7 +308,7 @@ async def report_node(state: FinAgentState, config: RunnableConfig) -> dict:
 
     settings = get_settings()
     out_dir = settings.resolve(settings.output_dir)
-    stem = f"{state.get('analysis_id', 'report')}"
+    stem = _report_stem(state)
     paths: dict[str, str] = {}
     md_path = out_dir / f"{stem}.md"
     md_path.write_text(markdown, encoding="utf-8")

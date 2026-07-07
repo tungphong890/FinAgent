@@ -121,7 +121,7 @@ async def get_analysis(analysis_id: str) -> JSONResponse:
 
 @app.get("/api/analyses/{analysis_id}/report.html", response_class=HTMLResponse)
 async def report_html(analysis_id: str) -> HTMLResponse:
-    md_path = _report_path(analysis_id, "md")
+    md_path = await _report_path(analysis_id, "md")
     text = Path(md_path).read_text(encoding="utf-8")
     html = md.markdown(text, extensions=["tables", "sane_lists"])
     return HTMLResponse(html)
@@ -129,20 +129,33 @@ async def report_html(analysis_id: str) -> HTMLResponse:
 
 @app.get("/api/analyses/{analysis_id}/report.{fmt}")
 async def download_report(analysis_id: str, fmt: str) -> FileResponse:
-    path = _report_path(analysis_id, fmt)
+    path = await _report_path(analysis_id, fmt)
     media = {"pdf": "application/pdf",
              "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
              "md": "text/markdown"}.get(fmt, "application/octet-stream")
-    return FileResponse(path, media_type=media,
-                        filename=f"finagent_{analysis_id}.{fmt}")
+    # serve under the readable on-disk name (e.g. FPT_dau-tu_2026-07-07_1530.pdf)
+    return FileResponse(path, media_type=media, filename=Path(path).name)
 
 
-def _report_path(analysis_id: str, fmt: str) -> str:
+async def _report_path(analysis_id: str, fmt: str) -> str:
+    """Resolve a report file. Reports are now named readably
+    (<ticker>_<loại>_<ngày>_<giờ>), so we look the path up from the stored
+    report_paths; fall back to the file's basename in output_dir, then to the
+    legacy <analysis_id>.<fmt> name for older analyses."""
     settings = get_settings()
-    path = settings.resolve(settings.output_dir) / f"{analysis_id}.{fmt}"
-    if not path.exists():
-        raise HTTPException(404, f"Chưa có báo cáo .{fmt} cho phân tích này")
-    return str(path)
+    out_dir = settings.resolve(settings.output_dir)
+    await store.init()
+    record = await store.get(analysis_id)
+    if record and record.get("report_paths"):
+        stored = json.loads(record["report_paths"]).get(fmt)
+        if stored:
+            for cand in (Path(stored), out_dir / Path(stored).name):
+                if cand.exists():
+                    return str(cand)
+    legacy = out_dir / f"{analysis_id}.{fmt}"
+    if legacy.exists():
+        return str(legacy)
+    raise HTTPException(404, f"Chưa có báo cáo .{fmt} cho phân tích này")
 
 
 @app.get("/api/analyses")
